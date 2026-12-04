@@ -1,5 +1,5 @@
 # Econ Desk snapshot
-Generated 2026-12-04 19:16 (UTC). Source: FRED unless noted.
+Generated 2026-12-04 21:38 (UTC). Source: FRED unless noted.
 
 Fed funds target range: 3.75–4.00%. Last move: 25 bp hike, Sep 17, 2026
 - Interest on reserves: 3.90%
@@ -12,11 +12,11 @@ Next FOMC decision: 2026-12-09 (5 days away), with new projections.
 - Fed funds target, upper bound: 4.00%; change unch.; as of Dec 4, 2026
 - Fed funds target, lower bound: 3.75%; change unch.; as of Dec 4, 2026
 - Effective fed funds rate: 3.89%; change unch.; as of Dec 3, 2026
-- Interest on reserve balances: 3.90%; change unch.; as of Dec 4, 2026
+- Interest on reserve balances: 3.90%; change unch.; as of Dec 7, 2026
 - Overnight reverse repo rate: 3.75%; change unch.; as of Dec 4, 2026
 - SOFR: 3.93%; change -6 bp; as of Dec 3, 2026; Lowest since Nov 2026
-- Discount rate (primary credit): 4.00%; change unch.; as of Dec 2, 2026
-- Bank prime loan rate: 7.00%; change unch.; as of Nov 23, 2026
+- Discount rate (primary credit): 4.00%; change unch.; as of Dec 3, 2026
+- Bank prime loan rate: 7.00%; change unch.; as of Dec 3, 2026
 
 ## Liquidity and plumbing
 - Fed total assets: $6.74T; change +$5.7B; YoY +2.8%; as of Dec 2, 2026
@@ -70,13 +70,13 @@ Next FOMC decision: 2026-12-09 (5 days away), with new projections.
 - VIX volatility index: 18.46; change +0.08; as of Dec 3, 2026
 
 ## Treasury yields
-- 3-month Treasury: 4.33%; change +1 bp; as of Dec 2, 2026
-- 2-year Treasury: 4.86%; change +2 bp; as of Dec 2, 2026; Highest since Nov 2026
-- 10-year Treasury: 5.07%; change +1 bp; as of Dec 2, 2026; Highest since Nov 2026
-- 30-year Treasury: 5.42%; change +1 bp; as of Dec 2, 2026; Highest since Nov 2026
+- 3-month Treasury: 4.34%; change +1 bp; as of Dec 3, 2026
+- 2-year Treasury: 4.86%; change unch.; as of Dec 3, 2026
+- 10-year Treasury: 5.08%; change +1 bp; as of Dec 3, 2026; Highest since Nov 2026
+- 30-year Treasury: 5.42%; change unch.; as of Dec 3, 2026
 - 2s10s spread: 0.22%; change +1 bp; as of Dec 3, 2026
 - 3-month/10-year spread: 0.74%; change unch.; as of Dec 3, 2026
-- 10-year real yield (TIPS): 2.91%; change +3 bp; as of Dec 2, 2026; Highest since Nov 2026
+- 10-year real yield (TIPS): 2.95%; change +4 bp; as of Dec 3, 2026; Highest since Oct 2026
 - 10-year breakeven inflation: 2.13%; change -3 bp; as of Dec 3, 2026
 
 ## Credit spreads
@@ -98,8 +98,8 @@ Next FOMC decision: 2026-12-09 (5 days away), with new projections.
 - Velocity of M2: 1.419; change -0.001; as of Q3 2026
 
 ## Bank credit
-- Bank credit, all commercial banks: $20.15T; change +$13B; YoY +6.6%; as of Nov 18, 2026; Highest since at least 1990
-- Commercial and industrial loans: $3.01T; change -$11B; YoY +11.5%; as of Nov 18, 2026
+- Bank credit, all commercial banks: $20.20T; change +$48B; YoY +6.7%; as of Nov 25, 2026; Highest since at least 1990
+- Commercial and industrial loans: $3.02T; change +$10B; YoY +11.9%; as of Nov 25, 2026
 - Consumer credit outstanding: $5.22T; change +$28B; YoY +3.0%; as of Sep 2026; Highest since at least 1990
 
 ## Fed balance sheet (as of Dec 2, 2026, $ billions)
@@ -113,8 +113,8 @@ Next FOMC decision: 2026-12-09 (5 days away), with new projections.
 
 ## Calendar, next 14 days
 - 2026-12-04: Employment Situation
-- 2026-12-04: State Unemployment Insurance Weekly Claims Report
 - 2026-12-04: H.8 Assets and Liabilities of Commercial Banks in the United States
+- 2026-12-04: State Unemployment Insurance Weekly Claims Report
 - 2026-12-07: G.19 Consumer Credit
 - 2026-12-08: Productivity and Costs
 - 2026-12-09: FOMC decision, 2:00 pm ET, and press conference, with new projections (dot plot)
@@ -141,6 +141,7 @@ Next FOMC decision: 2026-12-09 (5 days away), with new projections.
 - 2026-12-18: Surveys of Consumers
 
 ## Headlines: Official
+- Federal Reserve Board announces approval of application by First Bancorp (Fed press releases) https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm
 - Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs) (ECB) https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf
 - Nathanaël Benjamin reappointed to the Financial Policy Committee (Bank of England) https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee
 - Boris Vujčić: The AI opportunity for the euro area and the ECB (ECB) https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html
@@ -152,35 +153,34 @@ Next FOMC decision: 2026-12-09 (5 days away), with new projections.
 - Christine Lagarde: Why financial literacy matters for Europe’s future (ECB) https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html
 - Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure (Fed press releases) https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm
 - Statistical Notice 2026/10 - Confidentiality Permission Review 2027 (Bank of England) https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10
-- Piero Cipollone: Interview with The Banker (ECB) https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html
 
 ## Headlines: News
-- ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us? (MarketWatch) https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories
-- December 2026 FOMC Preview (Employ America) https://news.google.com/rss/articles/CBMie0FVX3lxTE5sSDI5bHpyekJ1NEV5ejdiZ1ozNEF5OV81aEFGamxiM2pFcEw4V1B6RnZ3Y1pPeEl1ampZdG0xV0lUbllOWXppNUhzSDVxREJISG41aHpjS2U0eHJhUjdIcWdVLXBIb0EzM3UzVVVubHQ0a3Y4cUdwWHhpcw?oc=5
-- Why has the stock market’s most famous predictor failed? (MarketWatch) https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories
-- Treasury Yields Are Falling Friday, but Don't Blame the Ugly Jobs Report (Moomoo) https://news.google.com/rss/articles/CBMinwFBVV95cUxNTnBpcTJhTktsSWNMWEpaWnJsUVRMdERHSG02VGVDcmZNVXRDYmIySHJvRnJsaFZRaGdZUC1IdlhfdVdRZzhjWnRQdzliN0tGMHQ5LWFWVTNjdHUyMHlaaG1kcThtRW9YUlhSNWlOeEM1NnhSMkJoMnFNTEdZS1I4N1ZsdFZqOHl0b3dhSEd3OV8tUmVzeVBWZjhybW11Smc?oc=5
-- We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill? (MarketWatch) https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories
-- The Economy Lost 6,000 Jobs in November, Wage Growth Edges Down to 3.0% (Center for Economic and Policy Research) https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzVrYXhESGZXYkl0Nk5hUGMzMi02VVZsUmdENXJ0MTYzWGR6RGhmbTNDN3VKNXJacXVaTDg2dzV0YXliVEozYjU3SS1SUGsyX0hMNDNmcF8ycE5POS0wOE93aHRJVEtzT0NCOHh1ZHl3Q09haDF1eWxraGZhcXItVVhXeHAtYjc2S0tScGc3NC1YSVBZcUh6QjBablVxQUFG?oc=5
-- Gold Rebounds Past $3,700 as Weak Jobs Data Pulls Treasury Yields Lower (BigGo Finance) https://news.google.com/rss/articles/CBMidkFVX3lxTE8wWWwwX2hTbzBBVThvc2tOam1LVkRKNlpsOXJXelpSdFp3UzE0NnlRaHdaM01yT2JYWWZBVkFqWl9IY3hrTDNQUWVNQzAxcEZtRWNlTDhxM2hYeHo2NzhmOHVIanF6NC1iWXhUeXJLZC1wOGVSckE?oc=5
-- ECB Vice President: AI Adoption Could Lift Eurozone Productivity by 0.4% a Year, Urges Europe to Build Its Own Infrastructure (BigGo Finance) https://news.google.com/rss/articles/CBMidkFVX3lxTFBIeUQtRVlTazZ6dWFWYnFHRDBaTGZHZ0h0WFZ4OFp2QVdraEJOS1JIUFJmcjNyVF9SODh4cklwN082WEszaENERC1xcTNKX1RHWWxGR1FBZmoxZEZ0QkZodlRkRkVlZTBFN1FncUctZlJMWEdPWVE?oc=5
-- Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging. (MarketWatch) https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories
-- The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda. (MarketWatch) https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories
-- ECB’s Lagarde is heading to Davos (POLITICO.eu) https://news.google.com/rss/articles/CBMif0FVX3lxTE5iVHBCYmVkVF9OVUxsRkNPR2I0eWh6MmtkNUxLQkdvMjREbXdWYWt1QlJSWGkzUkxtNFc1clQ5Vi1rR1ptaC1fZVJmWi04ME5wcjl4OEVTaG51V3R5eUhDUDd3YllmVFkwa3l5UjNJMV9wSFdwaWRjUjlsWml2b2c?oc=5
-- The Federal Reserve to update its interest rate policy next week amid inflation and home sales reports (The Press Democrat) https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0UtQlJuMXRHVEJNbmxTU0RSSmQ2R3RNMUN3OEVSeklaYjJkdnpMb0ZmZEJjR3hqSEp5RjRaUmVQMHMwaURGdGpYWms0U09ERF8xSXVEZmZxcGlRbnFqZWJvajR3YnIxbkdMNGpwLW4yWWU3Q0c2aVRncXRZc21QZldVVmIxbmZWYXFN?oc=5
+- Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances (MarketWatch) https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories
+- The winners and losers of November’s job market, in 3 charts (MarketWatch) https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories
+- Treasury yields are falling Friday, but don’t blame the ugly jobs report (MarketWatch) https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories
+- November Jobs Report Live Updates: U.S. Hiring Stalled as Labor Market Lost Steam (The New York Times) https://news.google.com/rss/articles/CBMid0FVX3lxTE9QdS02a01Uamk4bGs0dUxPSGxlQUNCd2Y0a0JrVVlwQU5ZWDk1dWJWN1ZZZ1J5NEl1NlVsV082dHdYN25VdlJIazNCNUNYT2hPTnJDclBjRzRDYnozZUpkemVsYjQ0Nnhxcl92a1d3MVNockEzbmc4?oc=5
+- Weak Jobs Report Unlikely to Derail Fed Rate Hike (Global Finance Magazine) https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5
+- Outgoing ECB President Lagarde picked to head World Economic Forum (Al Jazeera) https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjFpSzNxYy1SVGR0MVREZEl4aUlrZzJWMnpyMVNmbTNWMEVuc1lHamVtcmJEdWtuRmp5UndnOGtsMmV1bjk0RFUtVFJrU19vZDAxcUdaOEg2SHdHaVBJZWVoQ1FmTGhSbU9lX3dtZ1VDdG5aTGpiWWxPZUloSzNuRV9SV0twSDd5OVdCZE1kUWhnRTBWbDBZa1hyb2xaUUVYZEN2d25hNk5ENUJHMVYw0gG0AUFVX3lxTE5sNEUySWNoT3pvbWFqd3ZKcEs3aU1WZlB6ZXJ1VnAtUEdBQUI5UFVDOWtkWlZ6QzhnODZnUVhtZ2Rkc0pzSkhkc3RrdldDbDZnUnlzSm4wUEZCdVl0VjVsbEoyRUlhYUE0VUtud2ZoMUUzWnRmQVJ6UTVSeGg4a20wUnB0VXljb3RIREJ0TjhwSUlHa0ZxNGp0QV8xYmZSSzBOMTJZZlJ2a09MY1Y4dU8tMVZiVg?oc=5
+- Banks drop Fed stress test lawsuit in response to reforms (American Banker) https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVpULWhuWnVXcWZIZHdHUUFoNEJ6dG0xUWVlZTJVQXZtc0ozNm5tV2hacVJJRFF3YmFvX01KcTBIQTMwendKVWJWZW1XU3pjbmxZRnAtaFkwd3pMUTN6SVBTZTczOE5uS240aFdBOGFrN2VDUXJ4b05sb1JScE42MHQyQlZhVkUyaHlPalc3STEybmZjYi1xZw?oc=5
+- AI isn’t coming for your job. It’s creating new ones instead. (MarketWatch) https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories
+- Oracle shares sink toward their worst year since 2001 as debt fears mount (MarketWatch) https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories
+- Lula says Brazil will pursue solo trade talks as Mercosur schism grows (FT Global Economy) https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1
+- Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes (MarketWatch) https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories
+- World Economic Forum Offers ECB’s Lagarde Role of Chair (Bloomberg.com) https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVFmSkRCMldFQ1A1SU5aY0h1SVZucTZQUWNBajR6T2tvZW1fYWJibVBIY0FLaXRmeGxIX0RCekRaYVhGelZDZVkzWUh4TkV0em9XOUF6WHVZWmRzZVMtSFphVDJ5dHl0b0FncS1IeWhORDZySUU3T1R2WjNiOWJ1LVphX2EwdVFaNWpvVURkMFBYWjVJRHVKRzgyZnZUWlBvNDZRWGFJRGVZUQ?oc=5
 
 ## Headlines: Companies
-- Goldman says buy these 6 AI stocks with the data-center boom nowhere close to peaking (Business Insider) https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUxVTUNMUFBIVHh0Ni0zb1N5RzY4aEFva0M0NDZKSWtnTk83S1FQUTlfVEpXQWZUUEJ5ck93cTlMSEo1NHVSZXpiVk94QUhQZ2FHR3I4TUxqalhNYzYyOE1ORkx2cXpSSzk3QU9OZVp6QmtlMWhxcVVfZEh6MHNsSkV5LXNrRjBZTGc?oc=5
-- AI Spending Outrunning Big Tech's Cash: Goldman Sachs (ETF Database) https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjF0YTlEUjU4eHFkZG95ekdacjZUSWNNMk9FNWR5WTFyUllDa0U2SjZBQ0VybmVVOU50c1pyckc1aXgzTTVwSmVXQlhxQkJfNGdCVTNpNGdjRWNHaW8zVE5aV0ZVUHpwcG9PcEt6bGxqSGZ1Ti01d2ZpM2E4MlFUOWpNb3RUZXdld1o5RTZ2bjdhZ1Q1WUdNWA?oc=5
+- Goldman Sachs: 208,000 layoffs blamed on AI, 319,000 data-center construction jobs (Fortune) https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnh4NGl0a3N3RWNqcVpmVHhCUm0xWmo5T2ZubFd6d2U4MzVGN2U1MnMzNXB3LTA5dUJtcVNFNVFYS2x1YUJ2Qmh4T3B5NEw4ZzllYXVqUVhDNC0zSDNpRmxBV0pXa21MWU5HT2w5R1FOWmNkbEFtZks4eFdVend1WV9KTGt0UlllYlNDcjhtZENsNU15ejExampHRHZobVdUbUxib1RB?oc=5
+- Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet. (The Motley Fool) https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDZMUk5kMVBBME93MFBOM1ZCcUtsNnFwQzJkTWswT19FSFRWMEpMb2hRcl8xOFlzQnJpa2lVWm9HejlDQ21UZXd2RUdBcXJQV2RZQUh2WExlUml4cHZ3NGV1OXZpX0dTOHVWMVhuc1Z0ZkZMREE3RW4wWG4zREZVY3ZkSzF2eUR6Umh2Uk9GenZjZE00YVQxV1Q3d291MzhBVHA2WTg5MGR3T0ZvTFZGeGg3MXdxNzJu?oc=5
+- Bank of America and Truist Dominate Corporate Insight’s 2026 Bank Monitor Awards (FF News) https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjRxY3RDS3BJcGM0MWhIUTFEVlItY3pTdnpPaVdpaEZsQ2JieTV4ay1oUDFwLThGNU1UUWY2OEwxSXJYODBDeWV5VjIzNFBTcWRrMWpHTFZNS29kaTlwRjBxOEdjVzBaUzZQNmppTmltX3BLQzJvM200X3ZGNjlXSGNrNzFYV0ptT1E3bkEtbmktZ1lkdVhfV2QyRTIxNmp5YW1ic2NZSGxnbk9TMEhucGQ0QQ?oc=5
+- JPMorgan Has Raised Its Dividend 57% While Keeping Its Payout Ratio Below One-Third (24/7 Wall St.) https://news.google.com/rss/articles/CBMixAFBVV95cUxQTFdyQ2J6ZWY1ZjF1R0UwSU1mS1AyNzJGYnRQaDY1S1dZcW9Tbk92M0h5Ui1JWEJhWW83X2RNaHJORUVBb3lBMERtMXhMRkdXSUpiTGF3cnNHYTJfN21kWVY1UXFxdllYTk4zS1A3MzJiTHNJeWYtR2VYZy1VeTJOUkpscVhBelMwRDF6ekJnc2tWZUZuZFJjMEhJb3JaaUwycFc3Y2RLX2NLM090ZXNralpVcThyVll2bTc1VGpuZXRSQW1B?oc=5
+- Earnings week recap: guidance drives reactions as beats alone fall short (Investing.com) https://news.google.com/rss/articles/CBMizgFBVV95cUxNWWpZUXp2RVlYZTBELXlydTJ4LXF2V1pYVFByM3UwdThKQjdwVTFqbEZVSFBfSXF4cnZaTVhDMzNheVRFbnUxd25tc0NMZlFzanVNcWRMdHQzQVF0V1hMQnZsb28yQTl1NXhVZDJhMldmbFI5X3FVcm9WWUc2NjVDMnlVMTl3dG1YWFY3Zm9uMnZNVHg4ODVfVi00MnJRRjhlc0toSVhUXzN0YkxWaHhwbVBWT2lzTEtsU2RnTkJJaGI1ZktsQlQ1cHFlclFWZw?oc=5
+- Bank of America Is Down More Than 20% From Its August High, but $1,000 From a Decade Ago Is Still Worth More Than $2,600 (24/7 Wall St.) https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZl82WDRHd0c1WDlKQ2lKTXFMRUFmaFlUbkpJQzhVZlF0cjZkcUxnb2FuVU10WFNGcXptMFJaSGltcHBVQzgtZ0ppXzRNWUROWDZER3pJTlF6WUQ2eWNGTWFKak80anRrTURnRmlOdkNNRW4tcXBRcmN0VDV3a0pZYTVQX1oxNVo1YzFBLW0wWUZHV3ZiWTZYNWdPNWZ5TzhmVmtORE1HRzh0MWI2LVdlaVZ5R3VoNGZDcEJJTG1jSnNLczJwcElod1BEU2xhcXlzZHJaZWRUT2NRaG04bXY5eTJZcVhKdFJhNG41UXJ1dw?oc=5
 - Potential government shutdown could derail holiday travel (CNBC Business) https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html
+- AI Spending Outrunning Big Tech's Cash: Goldman Sachs (ETF Database) https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjF0YTlEUjU4eHFkZG95ekdacjZUSWNNMk9FNWR5WTFyUllDa0U2SjZBQ0VybmVVOU50c1pyckc1aXgzTTVwSmVXQlhxQkJfNGdCVTNpNGdjRWNHaW8zVE5aV0ZVUHpwcG9PcEt6bGxqSGZ1Ti01d2ZpM2E4MlFUOWpNb3RUZXdld1o5RTZ2bjdhZ1Q1WUdNWA?oc=5
+- National Bank of Canada Earnings: Strong Results and Medium-Term Targets Raised (Morningstar) https://news.google.com/rss/articles/CBMitgFBVV95cUxOQUFudHY5SzJmZE82Ukt5MUxkLXh3aTBHSFdzbFgzX2R4al9ZWWxSNnBDVHQ1WGNuYjBSQXhMenU2YmdUNFlKYXl6azJBVEswU0EwZHBxNVhOOFluMTBzeFU0c0ZLSVVmZXJyQkJSZ3h1S0l6OW5uZjViMTdWQTloQ3U1UWJQdi1ibDBWSU1UQ1c4OWNZQTVqNGQtVWttcUxxT2d0ZDYwV1J2cW1qalltV0U0aFVGdw?oc=5
+- Goldman says buy these 6 AI stocks with the data-center boom nowhere close to peaking (Business Insider) https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUxVTUNMUFBIVHh0Ni0zb1N5RzY4aEFva0M0NDZKSWtnTk83S1FQUTlfVEpXQWZUUEJ5ck93cTlMSEo1NHVSZXpiVk94QUhQZ2FHR3I4TUxqalhNYzYyOE1ORkx2cXpSSzk3QU9OZVp6QmtlMWhxcVVfZEh6MHNsSkV5LXNrRjBZTGc?oc=5
 - Why Individual Investors Are Increasingly Seeking Out Alternative Assets (Goldman Sachs) https://news.google.com/rss/articles/CBMiuwFBVV95cUxQald5aDZRRVpmMGRxbTZXV2tqcnQzb1g1VElUWXJJZVpxVk96aEVESDBXSC1ENVQ0TzhkYVlEM0w4TlV0UXUzTkJMRldQcjR4MVBMVlI4NzQyQXJfZU1QcFRab2JXcW55LTVlRjM1RXc0aDFtWVBnNzh3QnNURXE0U1AxUWotdE5wbFJUU1JNazdYLXBNT1VjeWlZX2lIRGg2M1ZmdGxiMEdhRDl0NGpBUkg1MHl6cTBxMzF3?oc=5
-- DEUTZ Aktiengesellschaft (DEZ) Reports Goldman Sachs Voting Rights Change (TradingView) https://news.google.com/rss/articles/CBMizgFBVV95cUxPUmFRNllnS0l6RmRRZV9fMVpiZWlRcm9qTG5ZS1hIWjZ2RnJUaTQzZk5LbkV3bDZJeGM1QW5pZlFOeVU3aUNpMlRUUDJqVlpxS1llM2RYdUIzWnVFV1VvNkxsbnN3OEduMUdsaGZxUE5sdXlzZHhtN0VwVkdSVkNrM2RyeW9OanhBUG1GSDV1TTZLZ0RNNkx2SkFranRTMWZPRWs4NDZIRm5jU002YWtvZmdWSlU0MjNWUmEwVm9tZDM2dFR1MU02OGRfeFNvdw?oc=5
-- Morgan Stanley downgrades Bank of America on capital markets growth, expense flexibility (TradingView) https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcXNFMGowdW1SbG5peklmUDU1QmhGVTVJUmhPYV9YVVlkQzBPWXd2R1V5TGtUaFVnQk5WdVM5eUdQMHJjaUkzMDB4aVRkNWp2ZlV4czBaTTRocEpDaDBlVW9vam5fQVhQa2pTU1FfQjVET1JyWHIxT2dVc20zMTBodDVHRjdYOTZxWUJmeDJqdGFWV2U5emdqZDg2MS1Ta0daRmM1VldMNEJybTViUEtRVEh1UWI3Vmp4c2dsbXl0ZTY2VFVBN2s3R1BTTHZTMlVnaE5vRUxGR1hYdThqSWk3VGpobXU?oc=5
-- JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point. (24/7 Wall St.) https://news.google.com/rss/articles/CBMihAJBVV95cUxNVnVzNFljUUNPdFVHTDYzcGlzemdkd2gyZ21qVnk2RklFOVRzejU5emJHRW1qVDdEcUlmR2JrVmVtbnRoSkxwa2paSURtai10Y1FaNjdHQnk3NmYtSTl3SHR3VkhhYmhPOHZiMXczUzhQLTZmdmhOdjNqN0d0TDdyNEhwZGxUOUFCWU9RdXlrcF9EYV8td1RDN1E4enlGWllpQklNaUVzZWRVNEUtRXFXODkyMHhYT3Z2MEVIUjhTX2JiV0hFcG9jd3o1ZjhIYkFsMEtwNUc0dkRXYkhQd0RPZHdpd3ZpVzRPWV9fNzMyeVQyT3puTllSWTJsMWtBYU1MZUkzUQ?oc=5
-- Small businesses urge Congress to make effort to lower costs in Goldman Sachs report (WBMA) https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdXFISFc3UGoyNjVtMDhZUXFEaFktQWxieE9Yc1hzRDNqODU3dXJjQ1dXWUJPd0VrZjg4MUd5WEtWWkc2UjBQYlBwSWxaV0JmSHBFc0k3TXJINXJ4b1NlVHRWaC0tczZKZkJiQWszQ3JkZWVzY3BDYUlad3JEM3RfVHplbDU0X0FaN2FPRFlEZWtHSm1CVjVWTmUxTjZrTVJNWFYwVWY4Rk55bjduZUk3YXM3c210QmExOUxmWXRSZnAwVlNiQ1JDX2xJaTYxaUZTQzNwVGVZV2NYeDZqNXJkS3k2b1FCeHE1dXRSR081cng5VkpaV2c?oc=5
-- KNOT Offshore Partners LP Q3 2026 Earnings Call Summary (Yahoo Finance) https://news.google.com/rss/articles/CBMimAFBVV95cUxQalNXa1FRdmV1Snd3ZUxheV9oOHNHQXJ5d3NiOFdrRnN0MUF1eUVhNUlQQ0R6SVlaT1ZtaXUwZ2hXaFNEQS1Mdml2bEllX0RuZVJadWFOcC1jaEVCeTc3U3ZIcV94N2V5Wm1OWDFmVXFiWFpGT2piQlVoX055VU1XTlFIWjd6VmVOb0NEMldvUWRnR195NHplWQ?oc=5
-- Goldman Sachs sees early signs of AI taking American jobs (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGVrdE1WR29WYk1WNWlqSERjd2pKWGxFdHRoOGZkcllLdmRGQWM4cXNYbThFR001OGFHckRqZ0Z3My00ZHd2TVZPancwUURlR2hhajh5ZGFBRTVWUThIaF9HeWtiendxcGEwNzBIYkJucmVYcWhldXZVclFVVGlyWUVuSmdEYzUxTm9SMV9BMGFMOWNUV2M2NFBn?oc=5
-- Why Is Toronto Dominion Bank (TSX:TD) Raising Guidance After An Earnings Miss? (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxPdUxBNlpJT016S21EeE1OLV9TZEJ5ak1Xcno1QTh6QU1YNXNQdHdfN2VoYUg2c2hORURfWGVEVURvTlkzci1ZdjJpcXhMdVRMSGVEU2JwT0RacDJFYXlYUXFITHR3aWhVRGxNb2F1aVRXV3pSMEhDV0ZXS3Z4VERzM0Vtc3BweG5maWtOVGdUQklUZGJrY1FkTTN3?oc=5
-- JPMorgan: Bitcoin Bets Turn ‘Extreme,’ No Immediate Risk for Now, Musk Says (Benzinga) https://news.google.com/rss/articles/CBMizAFBVV95cUxOYTVoU1lNRWZXTmwwY3pDakVQd0FLaDVkaDBIWkNKRUZhTUJIVU8xZUxuRlU0bDlnR0hnTkFtSWxhNVRITjJaZ3pCMVZjbmR0RHhxak1kaGh6Ykt3c19GWFlUN0tzd0Fua0hJZXVMLVBRcC0xVmluV1dxSTlrNDFIRERJNkFBYXh3RFF1TkpUSlBFSFBKOTZRdXJaVHZnaWVnakJNT3VIVVlFNVRYODVQX21RNkpFR0FmV3JuOG1TeUQ1d0lpanRaWGFVMGc?oc=5
+- JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point. (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxPbjg1VHNwQ2hWT2lVV3pCMWE0cmROUVpEYWlwSkhtTGgwQTUtVE1UQ1liLTZNUm91cnlLSDNxLWhEWjhjTXVmS2EwcG41VEFHRWZrb0ZJYzYzRTdONV96NTVySk5IeC1ac3dYeFA4QUlrU0lINTc5VUpVS2hreHNuS0o0WjlVRk5JZWV4Y3BnZlZhMzlmUzA5T1FxTlQ5QQ?oc=5
 
 ## Headlines: Research
 - Address - launch of State of Inclusive Instant Payment Systems in Africa (SIIPS) 2026 Report (BIS central banker speeches) https://www.bis.org/speeches/20261203-address-launch-state-inclusive-instant-payment-systems-africa-siips-2026-report
@@ -197,6 +197,8 @@ Next FOMC decision: 2026-12-09 (5 days away), with new projections.
 - The United Kingdom’s regional growth - unlocking the economy’s full potential (BIS central banker speeches) https://www.bis.org/speeches/20261126-united-kingdoms-regional-growth-unlocking-economys-full-potential
 
 ## Headlines: Opinion
+- Want to unrig the economy? Stop handing out corporate subsidies (Orange County Register) https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVJJaDdYeDJnUkZnQUs1UHhpMEI5aURTRWpyRzdqUDlselM4MEtDT2kyRl9jMlNWYmxJSldYek1WSmtObEJsNUhBRjVxcHNUR1JBbzNxSXhrTzllZzQyYTBxVi1OOG9kNzlDdXgtcVlTWWRNbjA2UzZSczF3THRRSHpMYVMwYW5OeEc3eWxzckwwTEZ4aHh4ZXBENmJYb1lCNksw?oc=5
+- FTAV’s Friday charts quiz (FT Alphaville) https://www.ft.com/content/ec49c98f-7415-4a2e-a15f-4f13fad490b2
 - Trump Media’s hype men (FT Alphaville) https://www.ft.com/content/4dc7554e-318e-4b56-b58b-5223bc43ecb4
 - The Fight Against Genocide Gets a New Weapon (Project Syndicate) https://www.project-syndicate.org/commentary/icj-finding-that-myanmar-committed-genocide-could-change-state-behavior-by-aarif-abraham-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 - Tech Dependence Is a Political Choice (Project Syndicate) https://www.project-syndicate.org/commentary/technological-independence-means-decoupling-from-american-big-tech-platforms-by-cecilia-rikap-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
@@ -207,5 +209,3 @@ Next FOMC decision: 2026-12-09 (5 days away), with new projections.
 - The CEO twist to work-from-home (FT Alphaville) https://www.ft.com/content/afbae471-a22b-4e18-b917-bf13db243f17
 - The Middle-Power Alternative to Tech Nationalism (Project Syndicate) https://www.project-syndicate.org/onpoint/middle-powers-must-work-together-to-escape-technological-dependence-by-lars-frolund-1-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 - OPINION | RBI’s monetary policy committee frontloads rate hikes with inflation breaching 6% mark (TradingView) https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcTVlUjhCNEVjWjhJc25PREkwemxRWmI0d3NnQVZQeHN4MHBxTVFoUVNibVVkMG1LczRTWXhXdkdveHJJTDRvWVFwb3Atem1fVVVzdjA3cW44S3lzekFKU0F4eFhUc3RNSzF1TURPNUZJVHVWbi1TV3VqRUNxdlh4VGpUTFR0ZjRuSFUxSXRGNko5T2k3OTZIaUhWRk9sb1l6RExzMXFWY3UyX1dzUU9RMU02R1BELXhoVWlPdnpjTVB3bWZENVhZakJXUTRRTURBSF9GaXdKVjVZTkVzc3RLeGNOUkphckVwYlJESA?oc=5
-- Inside Ineos’ Grenadier-based tax assets (FT Alphaville) https://www.ft.com/content/34ee4101-a3ee-4ea7-999a-afea8b807b57
-- Opinion | Blaming China does nothing for a world economy in need of rebalancing (South China Morning Post) https://news.google.com/rss/articles/CBMitwFBVV95cUxPTFJBYV9sRnlNOUJqT0h6U09wTmU5UnQ3aUFMMlNGdHJrOTRtYU1CVGlrbXA2Vml3LXNKWWxCSXpIanhLMGxvZkZfbndrYnVPelJFQ2tXaDlvQm9nRG1FTmpZTE12R21sT0VVZ2E0VE9adXpvNHRlaEV0QnJiR1p6UXVzQ0FFc3hJTHJxMnB3WTI3V21vRmI5TGh4MVFtSk1qSHhmempSYlZ3VUVQeUNqTy04ZDl6WVnSAbcBQVVfeXFMTVU1T0hYMG5fMVA2UFVRWTZwNVdkVU1JS1BueWhSbnNlY1VJaTRuMEdDcTBvVW9WS3kwN1ZYeERMcUF5ZFZOczFzWE5YZ29NaFRSSkRXSWpXMjh1Qlp1NlpDUFdmbFhHalg4UTJKUllac3NSc0h2anl1TVNpTmhSZVdQZmRCMjNxQzU0bjYwSlhLa2RKdUNwQnhfR3MzU1V2XzFKbko2QTVabmg5Wk9GaEtxSU5zSnFR?oc=5
