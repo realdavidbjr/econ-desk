@@ -1,12 +1,12 @@
 # Econ Desk snapshot
-Generated 2026-12-08 21:58 (UTC). Source: FRED unless noted.
+Generated 2026-12-09 00:18 (UTC). Source: FRED unless noted.
 
 Fed funds target range: 3.75–4.00%. Last move: 25 bp hike, Sep 17, 2026
 - Interest on reserves: 3.90%
 - Effective fed funds: 3.89%
 - SOFR: 3.91%
 - Reverse repo rate: 3.75%
-Next FOMC decision: 2026-12-09 (1 days away), with new projections.
+Next FOMC decision: 2026-12-09 (0 days away), with new projections.
 
 ## Policy and money market rates
 - Fed funds target, upper bound: 4.00%; change unch.; as of Dec 8, 2026
@@ -33,7 +33,7 @@ Next FOMC decision: 2026-12-09 (1 days away), with new projections.
 - PCE prices, core (the Fed's target): 3.3%; change +0.1 pts; MoM +0.3%; as of Oct 2026; Highest since Nov 2023
 - PPI, final demand: 6.5%; change +0.2 pts; MoM +0.3%; as of Oct 2026; Highest since Nov 2022
 - UMich 1-year inflation expectations: 4.7%; change +0.1 pts; as of Oct 2026
-- 5y5y forward inflation expectation: 2.13%; change +3 bp; as of Dec 7, 2026
+- 5y5y forward inflation expectation: 2.13%; change unch.; as of Dec 8, 2026
 
 ## Labor market
 - Unemployment rate: 4.0%; change -0.1 pts; as of Nov 2026; Lowest since Jan 2025
@@ -65,7 +65,7 @@ Next FOMC decision: 2026-12-09 (1 days away), with new projections.
 
 ## Stocks and volatility
 - S&P 500: 7,223; change -75; 1M -2.1%; YoY +5.1%; as of Dec 7, 2026; Lowest since Nov 2026
-- Dow Jones Industrial Average: 50,421; change -340; 1M -1.7%; YoY +5.1%; as of Dec 7, 2026; Lowest since Nov 2026
+- Dow Jones Industrial Average: 50,739; change +318; 1M -1.1%; YoY +6.3%; as of Dec 8, 2026
 - Nasdaq Composite: 23,826; change -361; 1M -3.1%; YoY +1.1%; as of Dec 7, 2026; Lowest since Nov 2026
 - VIX volatility index: 23.26; change +1.59; as of Dec 7, 2026; Highest since Nov 2026
 
@@ -74,10 +74,10 @@ Next FOMC decision: 2026-12-09 (1 days away), with new projections.
 - 2-year Treasury: 4.79%; change unch.; as of Dec 7, 2026
 - 10-year Treasury: 5.01%; change unch.; as of Dec 7, 2026
 - 30-year Treasury: 5.37%; change unch.; as of Dec 7, 2026
-- 2s10s spread: 0.22%; change unch.; as of Dec 7, 2026
-- 3-month/10-year spread: 0.64%; change -3 bp; as of Dec 7, 2026
+- 2s10s spread: 0.18%; change -4 bp; as of Dec 8, 2026; Lowest since Dec 2024
+- 3-month/10-year spread: 0.64%; change unch.; as of Dec 8, 2026
 - 10-year real yield (TIPS): 2.89%; change -1 bp; as of Dec 7, 2026
-- 10-year breakeven inflation: 2.12%; change +1 bp; as of Dec 7, 2026
+- 10-year breakeven inflation: 2.13%; change +1 bp; as of Dec 8, 2026
 
 ## Credit spreads
 - High-yield bond spread: 3.63%; change +8 bp; as of Dec 7, 2026; Highest since Nov 2026
@@ -112,7 +112,6 @@ Next FOMC decision: 2026-12-09 (1 days away), with new projections.
 - Everything else: 57
 
 ## Calendar, next 14 days
-- 2026-12-08: Productivity and Costs
 - 2026-12-09: FOMC decision, 2:00 pm ET, and press conference, with new projections (dot plot)
 - 2026-12-10: Consumer Price Index
 - 2026-12-10: Consumer Price Index Excluding Energy Commodities
@@ -137,6 +136,12 @@ Next FOMC decision: 2026-12-09 (1 days away), with new projections.
 - 2026-12-18: Surveys of Consumers
 - 2026-12-22: H.6 Money Stock Measures
 - 2026-12-22: Nonmanufacturing Business Outlook Survey
+- 2026-12-23: Debt to Gross Domestic Product Ratios
+- 2026-12-23: Gross Domestic Product
+- 2026-12-23: Gross Domestic Product by Industry
+- 2026-12-23: Gross Domestic Product by State
+- 2026-12-23: New Residential Construction
+- 2026-12-23: Personal Income and Outlays
 
 ## Headlines: Official
 - U.S. International Trade in Goods and Services, October 2026 (BEA) https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026
@@ -153,50 +158,50 @@ Next FOMC decision: 2026-12-09 (1 days away), with new projections.
 - ECB publishes new digital euro progress report (ECB) https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html
 
 ## Headlines: News
-- Lululemon has gotten off to a tough start this holiday season (MarketWatch) https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories
-- Has inflation peaked? This bond giant says yes. (MarketWatch) https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories
-- Treasury Yields Steady Ahead of Fed Meeting (Briefs Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDBkWURESlBJZmw5Y1FjalpldHJXUTg5Wk4tZllRSGxDeFFYcGNtN3BYcjVrZWVSZ1lMODFOUWFlTHpnbFo3SlJxRWxacFp0blQxWWdFYnZEQ1NOUTlHa250SzRZeWY5bTUtWWIzeU1DRTU2OTlzdmc3N0M5ajdMTmF3eDNJQy1lYVlhQTluNG5tdw?oc=5
-- Audi Workers Call It 'Operation Devastation' As 12,500 More Jobs Face Cuts: Report (Motor1.com) https://news.google.com/rss/articles/CBMibkFVX3lxTFB4TDZiTTFBZGZIdzFSVVlMZk5tRzBpRkJaY2xZNUdRQlNxQkd6ZkZsdk5Kd01kNXlOcG1KMG8wbV9PWWNSRTJnT2ExUTVKUlI5alN4T2dad1VfQUt1b29ScXZWY2NfeXI2WktxVnZ3?oc=5
-- I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage? (MarketWatch) https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories
-- Aside from tech, U.S. stocks are actually holding up this quarter (MarketWatch) https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories
-- Federal Reserve (The Herald Journal) https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEJKZnJWTHZSQ01ZYVdPQU9aT0FJZDh1QXRQTWVuRndVZnhzd3RtNmREU1YxUzN2NG84UUNQOWp4QXQ3dmpKekp1MGVoUXBCNnlrZzBaY1BYTHVNdXJFS2dQQXlrdEdjQkZLOUJ1SFFoOXNGY2ViamVaMFNObUwxN2dKbFpDbEZjZnFZcEdlVWFrc3E5MUY1V1JmVWJBYW41aXc?oc=5
+- Federal Reserve expected to raise rates (weareiowa.com) https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnlFWXJJRHZNVHRRbldGdTNUOWNFRmZ2OU4xcjVHYjI0bDhrMVhjQ0JHVnBHOG5sRU5peWpmZW15VWxzWEw2aUJZSUdqTHg1MllrRjUwN08zVTQyU1Rack5mc2xqQkUxMlB3cmRJMzR1SWhoS2Y1QmpIR1c2eFAyWHhGMXB4S1lrUHNVck1ESFFXck9fYmM1YXdUOWZBTmE4MmVNUHljbFhSZEV2N084WFB1d3hnZTFjTWc?oc=5
+- The Federal Reserve is poised to hike interest rates for the second time this year (NBC News) https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5
+- Lululemon is staring down yet another reset: ‘Our beloved icons became stale’ (MarketWatch) https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories
+- Jensen Huang spotlight hides bigger shift in U.S.-China tech race (CNBC Economy) https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html
+- Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says (MarketWatch) https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories
+- Federal Reserve expected to raise interest rates again Wednesday (kcentv.com) https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUnpxd3AyM2hocmdNZ1E2VXhxdW9sM20xbEE0ejFMaUl5Zk5DM05BdjZHOUlZS21UTXhFV2o5RHBKVEsxc29KN2I5ZGphSjlaNXRVeVhqeHRfbGw1UlNHTE9jVXIwUnU0U0t3YkNOX19QNHNuU1lRZ0U1QjNRbGh4aDVpdGRPMXhyYllhVXF2NndmZGI2X0tFNXVHTlAzNDE1Umo2SF9rTHRQZEdYZV9zYnRDN1dIT04xSlVHazJ5cF9SWVhoMFVHVFMwdHpFXzJxZWVMMlgxYjFSVDlJZ2hxQU9nc1d6NUFjaFRzSEx3?oc=5
+- Colorado economy expected to add 13,500 jobs in 2027, forecast says (Denver7) https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnlKMFVTQ3hXWW9naEU1S3lvLTc4RXg4Y0tYUjJXT2t5S2dwaDR4SmQwelNTZDVza3ZhSVg3aVpiOHJxazN6Y3hhTzF3c193RFZvbExvbnJZTGRicEoyQ3ZUZFZUVDlwbWt5d08wOVlscW02Q3NGdi1OaE5GRTd2eFJFbXY5QWNHMXM1Zk5jWWcxZFpybHJnN3BwTFRGM1Q0SUNQMENpS3djUQ?oc=5
+- Casino resorts could bring 17,500 DFW jobs and raise property crime, North Texas Commission report finds (WFAA) https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcDYwX1VSSnAtUF84RkhzbkJjQWxOdWlqN25rOGdEMDFodGZ1V09HRGJRN3Y5RUFTRDBHc2dKSUhkQkRfdlRJTjFPMXlEQ29OTHZ1MFU1Z0VOeFdMQkd6SVdGSzZsRTVud1dwYnl6cS1uRGdHUjFOS3hrcUVmU2I1RUtEQkRnb0pwd1dOZjk2cU4tdktHRXEyQXpNamt4blZzcnQ1QWYxLVRNUUZycThST1YtSUlBd1VSd1FDSGpCRE1sYXBrdHlHZVF1R1MyQUJhY2E4ZTh1dTZzZEkweVVuclFTT04wTVRxUF96Sk5uc0RIWDA1LWVyR2RSNEQ1QUpCOUtoZ2pxTTQ?oc=5
 - U.S. Stocks Up Ahead of Fed Decision (WSJ) https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5
-- My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice? (MarketWatch) https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories
-- Fed prepares to raise rates as debate intensifies over how high they need to go (WTOV) https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU3QzT0tPcDk1aTYwLXNvSEFBamRkMVk1dk02eUVhYUZPeHFfRXNMZUhzVF9uSkhrN2JudDFpYnBOWTVfWTI1NDhNNHIwaGFtblM0ckpJMmNuU0VRRlB3X0NYTXhLakNlcjlNQ3R6X2NMMU5yTjZhSmd6YmhhLVFpTVdDWjlidGNwdVR4bFRCLWNtazZLMGZ1VjVCZV9nYVctUUtJclJ5Y2dSYWJFYnJWa3Fac29zYVc3NldBR1FsdUFkY1pKSGRpNmhzUlN3bElSZ1dsMnNuYktWT1hqUU9uTVNoTFBwSElkVm0tLVBCVW4?oc=5
-- Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher (Boston Herald) https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY05qdEFQLVdqUTc5dlFGMkxKdm9FTE5EOXg1dWlyTlhRQkJTUkJVeG13ZDdNdVc1Qzh4YmFyd0UyYjdEMU43SVhheE1NbW9MeWpuYnFYcnQ2SU9GcWV0SE9Ga3BWUzU3ZjZ4dEJ6Yw?oc=5
-- How to stop money anxiety from ruining your holidays — without ignoring your finances (MarketWatch) https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories
+- US Stock Market today: Tech stocks rebound, Treasury yields top 5% (Beinsure) https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1hEYlROZXNSN3lsNlV4cEhyNmJtS0IwWXJmLWtreEZEVU1ZOTA5NFBhUmZCWTFtNHFZNng3bEtIZC1NbjZ6ZzJocnpWQzYtTHMxOWxIb1BOWDFncGhqRUNRWjE0dzBuSDJZLUFyVGF6Z0NtMTV6aDNYNUxISjZqa2VsTDlCOHMzQUtkcw?oc=5
+- Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says (MarketWatch) https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories
+- A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration. (MarketWatch) https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories
 
 ## Headlines: Companies
+- GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave (CNBC Business) https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html
+- JPMorgan Chase investigates alleged dark web leak of client data (Beinsure) https://news.google.com/rss/articles/CBMie0FVX3lxTE5tY2p6MDRrRVg0cjNoMVdBT0tNWXh0c2ZzUHdkbVNoNzFZWkZXMjRHaE1uZHVOUnpFbWo0WWJCaEgtTVRTSkhBTjVOMG5YUU1IaUxRQmlaNnpNMGJXZF9IV0dTQnRIcWZrcHd0NTBzZnptTndHdDVTeWFyOA?oc=5
+- Microsoft's Amy Hood on Making AI Spending Count (Goldman Sachs) https://news.google.com/rss/articles/CBMiakFVX3lxTE9ja2NZdXVrTzhpcFlNYi0xVEFvZkdoWWEzcVFkSGFrUWkxQkw5LVZHTGpKYXVzRWhzZGYwenVCS3BpRVZJenlpYThzNmlIMC1Fcnh6ZEpQNTUyX0JPczFlcTN3Ri10TjdtNXc?oc=5
 - Lululemon says it will exit footwear category, reports declining sales (CNBC Business) https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html
-- AeroVironment Q2 Earnings, Revenue Rise; Ups Guidance (marketscreener.com) https://news.google.com/rss/articles/CBMipwFBVV95cUxOT01HUm1DSWFDemRIZm14Wnl3cFlSVDdoWW00aHE4VUI2UWZ2dk1zMXJHYk5LWG43bVJtUjVCRC1DZC1WT1ZTNFpPVS1zMDFhbTMyeW55V3BWZjIzQnUwN3ZJaXhsN2F6QW5iQ3p3dFlWSHZxSi1VZHBtaXlrVFhaT1hMX2xrZEVnUlBwNVEtanVpbGxLNG4yN3BLcnREYzFlZzd3em1mUQ?oc=5
+- Earnings call transcript: Mama’s Creations Q3 2026 results miss as margin slips (Investing.com) https://news.google.com/rss/articles/CBMizgFBVV95cUxQSi15bkIxcDBFRU5DM1dmWlZlWE5VVFh6WmYzUzBGeXdHZll5MHEyMEJXOTNScVVzVEk0TXc2T1JXY2JtOWVFU0REdkhMYnN5UkczZ284SmlhcnlndTdNTWhnamZPY0Y4aTJMTXNHd2xPb19XNnI2S0NkelJ2U3RfaDBDZ3JDalpSSDc5cXV2VmF4LWJPbXZCZ0dLWkhyTUFCZ1RzUnR4SlZnMW5fZmlObzdhZGFOMS16NkxQUDFnU0NGU3hCcktsOVQ5MzFUdw?oc=5
+- How does Citigroup project Latin America’s economy in 2027, and what will be the impacts of artificial intelligence? (BNamericas) https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbjRtOGR6WlMweXV5ZUdtMWFQMTFZZEo2SC1JRnk5VUNyYzVVQjIyRFJiNE5YYWZuNnlnckVHRDJpanRWaW1RY280ZTBzaTdILWU3dWN1Y3lEbVZfRk9nMTgxdVVnQ3psU0ZDT2JId256NlMwc1pLZGhkVWVYM3ZOckEtY0pHUHJUeUs4cHcwNDhocm5ncTdJSml5bFp3OURYSVNnUjdyMVpPV2NiUWhEMmFYUmJmTVFZbzJxNVNDTzJPT1k1ZTBMdlZLMkNTT0lQR252ZEhLNFlGY1RtVGhqWXpWZWEtd1U?oc=5
+- AeroVironment, Inc. reports results for the quarter ended October 31 - Earnings Summary (TradingView) https://news.google.com/rss/articles/CBMi6AFBVV95cUxPajlMYTNXLWFUM1FmblJxTlBveTFrVXI0QVFsSTdTWTk5OUlGVXV0Sl9mZlZiRVNmUnhLa0hmT3BWU0JWOUZQNTRZQkd1VHFZWVloZUQxaGREelhLY05tZEdpejlodm5tSDM5S2ZDMW1DZ1RWa0pSNEJvM25kZFEtUXNFdUJlRmZtQU9YY2I5cERqdnd4clNxOHhROUs2SW9lQl9PRm5SVmRTT2szaV96eXJVOEM2TU1wZ3FQb1Vaa3dsOER0d1Uxenhka2tOZ28wVm53VXpVdU9URHFHOXNDc2ZHcGNTZFZt?oc=5
+- AeroVironment surges 10% on earnings beat and raised guidance (Investing.com) https://news.google.com/rss/articles/CBMirAFBVV95cUxQUGZnTmJ2QXliLXNfNzBLbDBhdFgyTHFIYUVLcFdGbjdxbjBBM0dSMjB4UHpERUd0Q1lVdkYzSGI2SWNBeTd6NVUxbHV0RzVRdzdyanIzM0ZxUmt2bVF4dVk1LWY2YWwtSWpDbk5ROWlXbTFxV2tacFRGb2NsMzJSZ3ZDVjBkTUk3M1ZweDJXa1RLQkNHVFdFRXBmOHFFTnAtT1R0V29LMHRLQU5s?oc=5
 - Lululemon Stock Sinks on Dismal Q3 Results, Exit from Footwear: Details (Benzinga) https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlFuNElOX0szanloQ0RCeUI0dTRyN0k5cEllZ0FyMjhzcmR5T0p0b29aY1NsS0R4SDdMVThldGRkV1lXS002enltVTZJbEVDQlJhTlhZUU9NQVNYMnp6RXlldUNaUnB0XzExcXhWWlBKbFpNSHVVWGxQdHNJUUNMYnlhaUVHZjhFQ1Zyaw?oc=5
 - lululemon athletica inc. Reports Third Quarter Fiscal 2026 Results; Announces Plan to Exit Footwear Category (Lululemon) https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0hkazFOakM1MXdUQVhZekUyS2hibWEwd05saUJxT0N2M282ZjN0V0JiaUVacXoyNDJrN3d1QlVDTFhodnp6a2pxZFJVY2N6SWpmVUs5bU5vOXhwcG90NldjN3NIMzNGVnlzaUN3aU1keHE3T3A5YzZxMHpjdUo2RkpCNVUtbUVM?oc=5
 - Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026 (PR Newswire) https://news.google.com/rss/articles/CBMixwFBVV95cUxOMENJRUxrN1hZTmlKOVJPdWZpVktBUXRzWmVNSDBHQTZERjdUbWw0SEdwWTNNeHh2TUZlQVVodzB0VVJhRTktNmtqWDY5eWxHZnhMQ1BWVXhiaVpveTlUeHRLRzNxLWdDNnlwaE9YSWZFOXV5aEx4VlhqbmNTeVU3VUJnWDg4eTZ1T1J3a2xJNnc3dFFzYTFUT1NGNGVIVkN5U3IzZUN1aFQyVGZyRlBFSlVaN0NPeTZLVmlaXy12TmE3SkczcFkw?oc=5
 - Mama’s Creations Reports Third Quarter Fiscal 2027 Financial Results (Yahoo Finance) https://news.google.com/rss/articles/CBMiowFBVV95cUxQRDVYWmFZdWVmSDJDZ25FSE1KbDRZc0lIY0M5VDBpMGd4bzlVLTduaUZaLThJblJEcG1Bay1naWdtOFBqd3pXVXBlZFVxSXVBdnA0RC1ZZngzcW5jSVhEYjN4Wl9XNFJjbUVJQ21kTU1jaHhaMl9CeTVQUWIyaVlqaUtYbXg4WDZ5UlU3OTh3TU9kUVh1d0ZkZU5WcGxjZGpZUWFN?oc=5
-- Veru Reports Fiscal Year 2026 Financial Results and Clinical Program Progress (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUxYbzVjZHVoc2czMHM5bUF4aEFWLVNXUy1Rdkh0VDFFNjVrMDlWVnVYOEJjX0xxck1DOW04SExPT1R3ckU4TklWNkNPNGpOU25HVzJQMGs4Y1ZuaFQ1VURpLXRGcXIyME45cTk0T0pEQXc2a2hsbi1ab1VGWlNfYVlaSV9jVDFMR0U4WkE0bDNvUVpPOGtJMnlWcw?oc=5
-- US regulators keep Citigroup under consent orders, FT reports (Reuters) https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnV6aFh6blFUemRXRkpFWFFVeUlweDJSeF9uMjMydVpDT3JmZkNzSlQtSUFHTmNlVklWa2RRUk9KOWluWEdOdVZrUkdfM1o1U0xCaFlaZk9HTlRHM0k0MF9la21HbUZHLTNWcXQ2cEY0VkFzd09iVlVFSlFRVHBzV2YtMDNTWkxuVkNFUDE1Ui1wYzU5SWxVT3E3aDg1Wk9TMmxLanNDTXhjdU51NzVBZkVjcw?oc=5
-- JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries. (Barron's) https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2dCaDZhcGpYdzRNWm5CT05nT1IydEFKcW5lQUhPX2llNS1rWE9EX05rWU5ia19GLUp3cGRQWEs0OGstTGVmNlNGbFVKbzFBQjhnVk1NRmI1Yko0R3F2eFN1eFFIcmYwclZBMUVuRlB5SDhXeG1JQUo1MlYxZDNHMVlLdDZxM3Z3UFl3dXl3?oc=5
-- Bank of America expert shares holiday budgeting tips as survey tracks spending plans (WABI) https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lmRU9NWV9xN2VlWTVlTnIzN3VjMzdMLUNHUW9zcEZYemRUMTJNenVmU3ktcnRtSjRZdWRBWG9obG9GTHM1NlNNZTVyUzhGNlkzaU5BZlc4WkZMQUJjOVZQVHFVRnVaOGVIMEJmQWYzaGJhUl80M1VnLTJZRWRVS1hMZFdEd0hTVHlSekcyRHhjbTk4b2VDNUxGODQ3MC0tX3NBanM1STVvWXpFZjNN?oc=5
-- Citigroup sees Q4 investment banking revenue down 10% Y/Y, lapping strong year (C:NYSE) (Seeking Alpha) https://news.google.com/rss/articles/CBMiswFBVV95cUxOTWFSZ3NwTTFsZjlaVWd6TVZxb2x4b1JSM0JCMnoxMzJxRWtabHJjVGY0aEdaR0haY3pmVi1xRmFIUGYzNVBxZHhjS2JpQWRxNUZ6U1NBQTZ5SjBlN2dYNlFubVF0OU5NUTBzWnVJc0J3TEs3em56bk9fNUJHdnlWNGxpRlp6dXcyY2tud3dpcXhtUm03R20yZ0UwZEs0NGplc3NQTmNvSmJLWmh4RFBEOGRHVQ?oc=5
-- ClickHouse in Talks for $25 Billion Value With Goldman-Led Round (Bloomberg.com) https://news.google.com/rss/articles/CBMitAFBVV95cUxOY2FQdXFRSVlYTjNQUkZnRk4wa3ZXajdmN0NWUGlWcWtBQ1lWMGxxblZfN2xrU1BSZE9rRzhkWFFibkhNaW8wSFdkNmtOZDQyN0ZxT1RtMDNBZmpzMU1CME02SkVkcG1iZFNKajl3RWpiSnQ5ZnFySk1WaWhyZHVLMjNlNDZDRk1nb2I0eld6MWM3WmRhN3VxWm9wdTRFUkplTUxOYmg2QWNnaERVZjA0Z3NrUkE?oc=5
 
 ## Headlines: Research
+- Global financial imbalances - looking back, taking stock, and priorities ahead (BIS central banker speeches) https://www.bis.org/speeches/20261208-global-financial-imbalances-looking-back-taking-stock-and-priorities-ahead
+- Hearing of the Committee on Economic and Monetary Affairs of the European Parliament (BIS central banker speeches) https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament
+- MSMEs as catalysts for building a resilient and inclusive economy (BIS central banker speeches) https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy
+- Supervision and regulation (BIS central banker speeches) https://www.bis.org/speeches/20261208-supervision-and-regulation
 - Sparks catching and damp squibs - where could we be really wrong? (BIS central banker speeches) https://www.bis.org/speeches/20261208-sparks-catching-and-damp-squibs-where-could-we-be-really-wrong
 - India’s debt markets - shaping the next chapter (BIS central banker speeches) https://www.bis.org/speeches/20261208-indias-debt-markets-shaping-next-chapter
 - Towards a reconstitution of Islamic economics in meeting the challenges of global economics and finance (BIS central banker speeches) https://www.bis.org/speeches/20261208-towards-reconstitution-islamic-economics-meeting-challenges-global-economics-and-finance
 - Climate and the cost of inaction (BIS central banker speeches) https://www.bis.org/speeches/20261208-climate-and-cost-inaction
 - Expanding opportunity through Islamic finance (BIS central banker speeches) https://www.bis.org/speeches/20261208-expanding-opportunity-through-islamic-finance
-- Global financial imbalances - looking back, taking stock, and priorities ahead (BIS central banker speeches) https://www.bis.org/speeches/20261208-global-financial-imbalances-looking-back-taking-stock-and-priorities-ahead
-- Hearing of the Committee on Economic and Monetary Affairs of the European Parliament (BIS central banker speeches) https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament
-- MSMEs as catalysts for building a resilient and inclusive economy (BIS central banker speeches) https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy
-- Supervision and regulation (BIS central banker speeches) https://www.bis.org/speeches/20261208-supervision-and-regulation
-- Connecting economies, strengthening Europe (BIS central banker speeches) https://www.bis.org/speeches/20261203-connecting-economies-strengthening-europe
-- Funded pensions - a game changer for society (BIS central banker speeches) https://www.bis.org/speeches/20261203-funded-pensions-game-changer-society
-- Canada’s monetary policy framework - a trusted anchor in uncertain waters (BIS central banker speeches) https://www.bis.org/speeches/20261203-canadas-monetary-policy-framework-trusted-anchor-uncertain-waters
+- Keynote Speech - Bloomberg Global Regulatory Forum 2026 (BIS central banker speeches) https://www.bis.org/speeches/20261203-keynote-speech-bloomberg-global-regulatory-forum-2026
+- Resilience in an age of shocks - lessons from central and eastern Europe (BIS central banker speeches) https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe
+- Government securities market: deepening liquidity, broadening participation and strengthening resilience - the expanding role of primary dealers (BIS central banker speeches) https://www.bis.org/speeches/20261203-government-securities-market-deepening-liquidity-broadening-participation-and-strengthening-resilience-expanding-role
 
 ## Headlines: Opinion
+- Opinion: Has inflation peaked? This bond giant says yes. (MarketWatch) https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUNKOWVGLU5XZXNNbWxXZnVSTi1yMDlHMjIzT3NXMWI1XzM3dUdvVUpLbUhpNmlGU2dGT2Z3bEFEV1FUaDhkVlp1dWVHbmlUR0tVRnNvd1dmcFhOYjV6TEE2b1dJd2tTT0JHOF9ZR3piSkpxYkFiZFYtVTN6ZTJ0STRPZVg4azlqbXc?oc=5
 - Opinion | How a surprising country became a model of economic growth (The Washington Post) https://news.google.com/rss/articles/CBMilgFBVV95cUxPc0tlYXVjX1d6R2h5QWhMcVBpcF92cm5md3JLTExGcUlnanBydU1HZzd6X3JOYXVHekhLelZnc0NRVHluZkxlNThBNTV6RzY2MGF6dnI0QzMxa0FGaUtfY0ZLZjFmNkhUX3dlYWhVS1M3V3N5MEpvZkpzQUxxM3FycFBEQmpkcnFHOXFzOGt5UzhraEV3Mnc?oc=5
-- Opinion: 4 reasons inflation may have peaked (MarketWatch) https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUNKOWVGLU5XZXNNbWxXZnVSTi1yMDlHMjIzT3NXMWI1XzM3dUdvVUpLbUhpNmlGU2dGT2Z3bEFEV1FUaDhkVlp1dWVHbmlUR0tVRnNvd1dmcFhOYjV6TEE2b1dJd2tTT0JHOF9ZR3piSkpxYkFiZFYtVTN6ZTJ0STRPZVg4azlqbXc?oc=5
 - Iranians take increasingly dismal view of their leaders and economy, poll shows (The Washington Post) https://news.google.com/rss/articles/CBMivAFBVV95cUxOcG8yOXFRZm43d3RZNHNUem5RTmpseUt5aHFOQkZCakgxSGQ2YkxuUUVTUjYyZ3dDZDE1WHJPVEdHY1Y0bC1FYWZmM3FZOFBkTWloV2oyWFAwc0llVmJKRjZ6MG5yLS1mME1vSjczc3dSLUE1ZVpkb1RaalAwZWVwSHNfTUJ5cEx6bjBLMUF4OG1DOGx2czg2blB2ekxYZzN2eFMxQlhOeVY5TDRFUjRsREpaRUR4V0ZzU2xoag?oc=5
 - The US Is Becoming More Like China, But Not More State Capitalist (Project Syndicate) https://www.project-syndicate.org/commentary/us-like-china-but-not-more-state-capitalist-by-ian-bremmer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 - The Illusion of Forward Guidance (Project Syndicate) https://www.project-syndicate.org/commentary/woodford-nobel-prize-should-not-renew-interest-in-forward-guidance-by-otmar-issing-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
@@ -205,5 +210,5 @@ Next FOMC decision: 2026-12-09 (1 days away), with new projections.
 - Oracle bonds are too big to flail (FT Alphaville) https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30
 - Opinion | Can Becerra and the Legislature really deliver affordability and curb inflation? (CalMatters) https://news.google.com/rss/articles/CBMimgFBVV95cUxQQzlNWDcxek93X3libERRLUhzOEZ0cTZXSEZhc3VBSkcwSUk4Q3VxR3hFU01mRkMzWmJJdFQ4eDJEaXNSbUc2c1luelNDbG1WNDYydU5uazF1WDh2dzB4TmVDT0IzMEZTZ01IMzhremdWVWVGWm5rT2pqVjJjNXlYa3ZJM0t0am56a0NKN1Y3Z2diMXJ6cG5hN0VR?oc=5
 - How to Stop the AI Rot (Project Syndicate) https://www.project-syndicate.org/commentary/ai-brain-rot-preserving-place-for-human-thought-by-dani-rodrik-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
+- The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. (WSJ) https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXVOQzRFR1N4UDN2QmdLaTJfUEpTaW5iQ09PMlVaMnhWaGpwLWQzMml2TWREQjNsNE9LQ1VENmR4Mlh4ODJvZHBJYm9FMUNmSm92NW1md2tvSjhrQk5aN2VFb3hIckw1TXBOVDRSVTFoaUxBRGY4VzZpNS1zNzhhZldrOVFUd2RLczZB?oc=5
 - Two More Years of Trump (Project Syndicate) https://www.project-syndicate.org/commentary/two-more-years-trump-could-be-dangerous-miller-hegseth-fanatics-by-ian-buruma-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
-- Alphaville LLC releases its 2027 Outlook (FT Alphaville) https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69
