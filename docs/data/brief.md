@@ -1,29 +1,29 @@
 # Econ Desk snapshot
-Generated 2026-12-18 18:22 (UTC). Source: FRED unless noted.
+Generated 2026-12-19 01:19 (UTC). Source: FRED unless noted.
 
 Fed funds target range: 4.00–4.25%. Last move: 25 bp hike, Dec 10, 2026
 - Interest on reserves: 4.15%
 - Effective fed funds: 4.14%
 - SOFR: 4.17%
 - Reverse repo rate: 4.00%
-Next FOMC decision: 2027-01-27 (40 days away).
+Next FOMC decision: 2027-01-27 (39 days away).
 
 ## Policy and money market rates
 - Fed funds target, upper bound: 4.25%; change unch.; as of Dec 18, 2026
 - Fed funds target, lower bound: 4.00%; change unch.; as of Dec 18, 2026
 - Effective fed funds rate: 4.14%; change unch.; as of Dec 17, 2026
-- Interest on reserve balances: 4.15%; change unch.; as of Dec 18, 2026
-- Overnight reverse repo rate: 4.00%; change unch.; as of Dec 17, 2026
+- Interest on reserve balances: 4.15%; change unch.; as of Dec 21, 2026
+- Overnight reverse repo rate: 4.00%; change unch.; as of Dec 18, 2026
 - SOFR: 4.17%; change -1 bp; as of Dec 17, 2026
-- Discount rate (primary credit): 4.25%; change unch.; as of Dec 16, 2026
+- Discount rate (primary credit): 4.25%; change unch.; as of Dec 17, 2026
 - Bank prime loan rate: 7.25%; change unch.; as of Dec 14, 2026
 
 ## Liquidity and plumbing
 - Fed total assets: $6.75T; change +$6.6B; YoY +3.2%; as of Dec 16, 2026
 - Bank reserves: $3.00T; change +$3.4B; YoY +2.2%; as of Dec 16, 2026; Highest since Oct 2026
-- Overnight reverse repo usage: $20B; change +$9.6B; as of Dec 17, 2026; Highest since Jun 2026
+- Overnight reverse repo usage: $0.5B; change -$19B; as of Dec 18, 2026
 - Treasury General Account: $850B; change -$18B; as of Dec 16, 2026; Lowest since Jul 2026
-- Repo operations (standing repo facility): $0.0B; change unch.; as of Dec 17, 2026
+- Repo operations (standing repo facility): $0.0B; change unch.; as of Dec 18, 2026
 - Discount window lending (primary credit): $8.9B; change +$0.1B; as of Dec 16, 2026
 
 ## Inflation
@@ -33,7 +33,7 @@ Next FOMC decision: 2027-01-27 (40 days away).
 - PCE prices, core (the Fed's target): 3.3%; change +0.1 pts; MoM +0.3%; as of Oct 2026; Highest since Nov 2023
 - PPI, final demand: 5.7%; change -0.6 pts; MoM -0.1%; as of Nov 2026
 - UMich 1-year inflation expectations: 3.7%; change -1.0 pts; as of Nov 2026; Lowest since Feb 2026
-- 5y5y forward inflation expectation: 2.15%; change +4 bp; as of Dec 17, 2026; Highest since Dec 2026
+- 5y5y forward inflation expectation: 2.15%; change unch.; as of Dec 18, 2026
 
 ## Labor market
 - Unemployment rate: 4.0%; change -0.1 pts; as of Nov 2026; Lowest since Jan 2025
@@ -65,19 +65,19 @@ Next FOMC decision: 2027-01-27 (40 days away).
 
 ## Stocks and volatility
 - S&P 500: 7,197; change +223; 1M -2.0%; YoY +7.1%; as of Dec 17, 2026; Highest since Dec 2026
-- Dow Jones Industrial Average: 48,974; change +1,057; 1M -3.5%; YoY +2.3%; as of Dec 17, 2026
+- Dow Jones Industrial Average: 49,575; change +601; 1M -1.2%; YoY +3.4%; as of Dec 18, 2026; Highest since Dec 2026
 - Nasdaq Composite: 24,420; change +972; 1M +0.4%; YoY +7.6%; as of Dec 17, 2026; Highest since Dec 2026
 - VIX volatility index: 20.38; change -3.39; as of Dec 17, 2026; Lowest since Dec 2026
 
 ## Treasury yields
-- 3-month Treasury: 4.39%; change unch.; as of Dec 16, 2026
-- 2-year Treasury: 4.71%; change +4 bp; as of Dec 16, 2026
-- 10-year Treasury: 4.90%; change +6 bp; as of Dec 16, 2026
-- 30-year Treasury: 5.30%; change +6 bp; as of Dec 16, 2026
-- 2s10s spread: 0.18%; change -1 bp; as of Dec 17, 2026
-- 3-month/10-year spread: 0.59%; change +8 bp; as of Dec 17, 2026; Highest since Dec 2026
-- 10-year real yield (TIPS): 2.81%; change +4 bp; as of Dec 16, 2026
-- 10-year breakeven inflation: 2.13%; change +4 bp; as of Dec 17, 2026
+- 3-month Treasury: 4.40%; change +1 bp; as of Dec 17, 2026; Highest since Jul 2025
+- 2-year Treasury: 4.81%; change +10 bp; as of Dec 17, 2026; Highest since Dec 2026
+- 10-year Treasury: 4.99%; change +9 bp; as of Dec 17, 2026; Highest since Dec 2026
+- 30-year Treasury: 5.38%; change +8 bp; as of Dec 17, 2026; Highest since Dec 2026
+- 2s10s spread: 0.17%; change -1 bp; as of Dec 18, 2026
+- 3-month/10-year spread: 0.56%; change -3 bp; as of Dec 18, 2026
+- 10-year real yield (TIPS): 2.86%; change +5 bp; as of Dec 17, 2026; Highest since Dec 2026
+- 10-year breakeven inflation: 2.14%; change +1 bp; as of Dec 18, 2026; Highest since Dec 2026
 
 ## Credit spreads
 - High-yield bond spread: 3.71%; change -18 bp; as of Dec 17, 2026; Lowest since Dec 2026
@@ -98,8 +98,8 @@ Next FOMC decision: 2027-01-27 (40 days away).
 - Velocity of M2: 1.419; change -0.001; as of Q3 2026
 
 ## Bank credit
-- Bank credit, all commercial banks: $20.20T; change -$7.7B; YoY +6.6%; as of Dec 2, 2026
-- Commercial and industrial loans: $3.03T; change +$6.1B; YoY +11.7%; as of Dec 2, 2026; Highest since May 2020
+- Bank credit, all commercial banks: $20.26T; change +$48B; YoY +7.1%; as of Dec 9, 2026; Highest since at least 1990
+- Commercial and industrial loans: $3.04T; change +$12B; YoY +12.3%; as of Dec 9, 2026; Highest since May 2020
 - Consumer credit outstanding: $5.22T; change +$6.2B; YoY +2.8%; as of Oct 2026; Highest since at least 1990
 
 ## Fed balance sheet (as of Dec 16, 2026, $ billions)
@@ -112,9 +112,6 @@ Next FOMC decision: 2027-01-27 (40 days away).
 - Everything else: 60
 
 ## Calendar, next 14 days
-- 2026-12-18: State Unemployment Insurance Weekly Claims Report
-- 2026-12-18: H.8 Assets and Liabilities of Commercial Banks in the United States
-- 2026-12-18: Surveys of Consumers
 - 2026-12-22: H.6 Money Stock Measures
 - 2026-12-22: Nonmanufacturing Business Outlook Survey
 - 2026-12-23: Debt to Gross Domestic Product Ratios
@@ -150,32 +147,32 @@ Next FOMC decision: 2027-01-27 (40 days away).
 - Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes (Bank of England) https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026
 
 ## Headlines: News
-- Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group. (MarketWatch) https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories
-- We traveled to Italy on a Social Security budget — and saved hundreds using AI (MarketWatch) https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories
-- The Federal Reserve Act of 1913: A milestone in building the world’s best financial system (George W. Bush Presidential Center) https://news.google.com/rss/articles/CBMixwFBVV95cUxNa3FhREg5amNlTmx6SkdVcmU5MTRhNTVYdlVtVklZbEdPcnlUMy1xd1A0TGc5Y21CdTlId01ra2xnUmxTc1NHZ3dCeWR1WjJkZlB4Q0hWRUNhanBPZXBVOEl0RHY3MWVwWUVFUnduUUJ3WDlIdkJGZVIyVlNRQWlWSEVIcFA1VlM4a2NhM3FZRG9IR2dVVGpuZTYzZURiLXlLaExsTEVVc3UyRmpUbU5GR1pnNWVEdUczcU80SGZ5d2JYUkdoWTg4?oc=5
+- U.S. Treasury yields surged as stocks and oil r... (Pluang) https://news.google.com/rss/articles/CBMijwFBVV95cUxNa29iWGJvdXNtRW9MbC15S1NodnZPbmhiYlhhODNCWWRGdHlVSGFFQjAwYlFEVFNKelhjcWR6TFFHZjBYMjl5R05YWjljV2w2MlBUS2hQc0RNWEM3Yjg2Z0NVMHUzaGt4dWc0Q0JqVGt2bVlYWkxITmhRRTJOMEtlNENQdVh4cTZqODhXTm9EYw?oc=5
 - I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel? (MarketWatch) https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories
-- Why the classic 60/40 portfolio is still doing its job, even when the market gets messy (MarketWatch) https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories
-- Here’s the setup for tech stocks to rally through the end of the year (MarketWatch) https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories
-- FILE PHOTO: Federal Reserve Governor Lisa Cook attends Oakland Tech Week in Oakland (The Daily News | Texas' Oldest Newspaper) https://news.google.com/rss/articles/CBMihgJBVV95cUxPNDN5M3RFbU9OaGxabkxfQnAtNXcyWEJ5aWJwb19zakRmaGViLU14TTRhWllQVEFsc0RkY0FYUTFzZ1NsS3dFSGNicXE4b3NsampYNDY0R1BsZ0RIQzJvM3FsY0Vwb3J5V19xX21WeExxQUZvQ0xBbjlXcnVaZC03eXZhMXh6MjhGQkVoN0ZDVlk5c2pZcDludXZjVk9CcUhLcWJISV9ZS2YxeVQtMTJWblZqdldvMkpXd3FkQnpfaW5pTDhnbmtHWHNzZ1ZfQUMwemI3RW5QRVZsYTc0bmxWUTJzT1FoYWVoWjR2eDVYN2g0ZDM1V203ZnBWNkhQTHNsblhRT3p3?oc=5
-- Behind closed doors, 70% of top CEOs and leaders are worried about a recession next year. They're looking at the data (Fortune) https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV1M3MzBOMjZSRTVyWEhkQXJDcUp1NkxyTzZiamFibThUVDZ1ZE9PUHk4a0JORmdhcGNENnc2UUpOb1dZczVPZFc0ZWtHV1hZSlBmT1pJWEVwM0FqV2hlb1dnY0M0QXdNYmR1UnZlVzkxRDRQM3dia0s0NE1KWG43RFRXOWFiM01jWHpR?oc=5
 - ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes? (MarketWatch) https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories
-- Trump to review White House report on Fed's Cook 'soon,' Hassett says (Reuters) https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5
-- ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target (Bloomberg) https://news.google.com/rss/articles/CBMitAFBVV95cUxQWGdTUUJQLTV3cmNUSjJqbmxiOFN2d3p0bTR1TVBsRGQxYWVIVmEtUHhLQm4tSlNsLU9LYl9jdEgxX21vWk5UNTlQV3d0TnZ1a18yYVd2T0hHa2NaaG0zT2FER1FNcGhseGxGaVVTNnBEUDdWeHdLNXR6WjlfcWhVZnlyT0l3cGtMU0d4Mk04UW1rNW00WndqeGNMejlKVEpQN1FObVNvYTRBV0hfQ2pBNDVDVWs?oc=5
-- How can Maine send a message that the state is serious about jobs and investment? (WMTW) https://news.google.com/rss/articles/CBMikwFBVV95cUxQV1hZcHFqc0pNRGd6WkhadHVCUlJ6MEllOVlGQjhuVk5waUQ3ZTBMUlRVaGlhelpUeThUQ2tsaXJJS2l1WVN5OF9BUDJIa1E2ckw3SllTN3Z1MlpJTW1fT1p6eTZPcDlDN2ZsTnhpczFFNXJjY3hEUXN3OEViSnZhckM2ZU9YQmhkQ0NvQmhyZGpUV0U?oc=5
+- Federal Reserve's Suspension of Dollar Transactions Chokes Libya's Imports and Drives Dinar to 12 per Dollar (BigGo Finance) https://news.google.com/rss/articles/CBMidkFVX3lxTE5MQnIzemVNU0JUU0RLQTF0UDlfc0hmMXBnY0Y5MWNlQVVZdjZkYUVjNTZsRHcxazZkaWJSZlZOaFNEWnM0RWdyLUVEdm5SODNHQ1dibDJXT2dCS3p4ZktUWVNpdExieEVPOEhjY1ZjaU9VaWhqRlE?oc=5
+- ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? (MarketWatch) https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
+- Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally (Reuters) https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5
+- Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon (Bloomberg) https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzdBUW56bWtPNktqdzFBSkx4cWRicFRUNG4wOUxvRFQtalNVWGJ4bVBVa3JZS1Zpdk1QQWt3UFRVa1JzZHdhSDdVNXZUbVRTVzlxSGU2RVFsZW1CbE5oOFRhTGNyZFNTUWM4WHRhNW01NEdpSHB4VTJXRnl1Q0hOd3BrSU11dnROMXBfZ1pFWlZEakZJVEJiV29LUlNLWXpmUFczVkhpQk5BMEE3OVB2SnNhVQ?oc=5
+- Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion (MarketWatch) https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories
+- Trump says he would like to fire Federal Reserve governor Lisa Cook (The Washington Post) https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5
+- Tenth District Services Activity Increased Further in December (Kansas City Fed) https://news.google.com/rss/articles/CBMivwFBVV95cUxQdUtHaVNud1VPa1Y4eTRoeTQyQmdtMXJhRmZKZlRTOWRSR01zekZtaXYxaE4ycDRpaEJ6MUtYVDgxNmxqdUsycDJPY3VZMTRycFhSQ0xLSDZwYkhSZW5vWVpPcTN4dUJKaDNPeDRoVWxMMlF0V0xYUHczblFLS0NxUzdjbU5TOVlGUkFBdmZ2MlpqdXJjMlRPNkxZQWlrVXRWb2l6U1V5RmtfUnFtbS0ySVVvcW9oRXAybVFEVG5ycw?oc=5
+- Trump says he wants Fed's Cook out, as Hassett prepares report (Reuters) https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5
+- US Economy 2027 — Growth Continues Despite High Inflation and Mortgage Rates (The Korea Daily) https://news.google.com/rss/articles/CBMieEFVX3lxTFAzd0syNTlCVXBuY25WSzFFZ19rekxLRDZDZ2taV0prbzR4V3EzSWFJbFJ6Q1MxM2ViQjBlOUVES2gzTy1uUTVQMkcxV0lSU1JxNjJxUFdSTE1UVkFKRXZuWTRlSmhyN1pVNXpiN29pVmVSM1pFakUtcw?oc=5
 
 ## Headlines: Companies
-- Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend (CNBC Business) https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html
-- JPMorgan, BofA Join $412M Loan for New York Chip Plant (The Defiant) https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0tOOGxMbzJfY2RQRk5BVkUtSmxacDRLS1hRdTJmaVNVUEY0Z3hVNjMySXExZjI2MTBvZzc0bFhId1NGczhhd1RuemU5Qnc2VldVV05UUDR4bDhSaE9fbjV0dHBicDREa0c4TTJnMkM3MWlwak9sRmxyelFLWnd1YzVUTWtmdnk5OEFBLWRvblNucnNNQk80dnR3?oc=5
-- Bank of America Targets $800 for Western Digital—One Clue Explains Why (24/7 Wall St.) https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2ZvbHJLakdsTXFvQUpsN3I1VmRhTDZEOWdSalNTRW8zLU1qRUtxZ2I1R1FQRE9kQWtvRF81M096MkZaV0M3YzBRREVNZEVxS2NKbFg2MU9PMnBzaVhHT1NvdGZxU3JYSnRmd1kyNTlickxnRXlYeV9PVHJXUFc2QkJWXy1hSUpzQk9CTGt5TmFHb3FLa3NBTHU4NGhRVGRiSlZhcVBjbmE0UGlTME9oLTZXWQ?oc=5
-- SEALSQ Corp Establishes FY 2027 Revenue Guidance of between $45 million and $55 million (Nasdaq) https://news.google.com/rss/articles/CBMitAFBVV95cUxPVENhZTB6ejhReHNGN3Z3Nlp4Vzl2VnhkVXNWclJJS01RbHduTzlDcjJXTG0wZGxBUG5ibm5aeXdqZU1fQnBTUF9mUUNWTmd4bUR4NV8xMG9XdDc2dzc0Mk1SYkFKWW1yM1NIM1JiLXJtYXUycVhza25BXzFoMzdhOV9BV0t3TUxlMzVfN0VKUnQ0aHlMVlV0WjlFdUNFVjg0VVMtUFFESVhCNzYzeDFnMFJtb2Y?oc=5
-- Carnival Earnings Just Gave the Signal for Cruise Stocks to Rally (Barron's) https://news.google.com/rss/articles/CBMie0FVX3lxTE4xbE1fVmpWakZ4TkczcjkzbFZoalRUazk1SE5reDlPTUk4UE13YkpUZE0yZmFNM2hQVDM4SmNaeEZJcTkwSjN0MVYzaTc2X2ZJUmxDU1pialkxU1hpSnN0Y09sN2hxWGZyelQ0M0g1cGNTSzFZNF9wZ1p2RQ?oc=5
-- CSP Inc. Reports Earnings Results for the Full Year Ended September 30, 2026 (www.marketscreener.com) https://news.google.com/rss/articles/CBMixgFBVV95cUxOSTUtRUNSckNUMVA1MUc0aDllN0Ztb2ZDNGFYWVd4b1h0VW1nY3R3LUU1eTFlODAtb3o5Y01HY1ZiblhaV1BEbXF6QmMxS2FIbE94ZHUxUEs1cHNKaWFfSzY4TkVrOTAwSkdhaUhBNHp6aTlNbXFpLVRpdmk5eE9RWHo0cFZjeFlTaEozNWdxRUNsUzhYWEhzeHVlWXlpUXlCVUdVU3NVVXF0RFNRblhQUlNNZkZwdEdzamJfX1NDSHJRQ3FJOEE?oc=5
-- As Americans Make Their 2027 Resolutions, Bank of America Data Shows How They Did in 2026 (Investopedia) https://news.google.com/rss/articles/CBMixAFBVV95cUxQSElPMmlLVWpPNWtHazBSY0wyOHpDVjZDRUhsZ3VXZVdGQkFWWVZDclU1ZEtGN2xBdDVyMnNPQ3ZIUG9Vbm1aVDNPdGEzVm1rbEVQcVUwbEdDQlBXZUlYcUFYTXVJelBBcllNWE5pRmdadV9MMTdpcHhJVTM4Y1Z3QS15dVJvYVJJd1JyUEUzUWE0RXU0eEJjVzNlSUJqcTU3QVl5ZHJMaUNvd2hDRzlROW1TcVdmWFZBRUJuQUlyUnh2amxu?oc=5
-- Bank of America is giving 18 million customers a new gas discount. Here’s how to get it (Fast Company) https://news.google.com/rss/articles/CBMivwFBVV95cUxNSGdNYXN0RjlYX29udlJnUkVXTjdCLW9wQld0a0t4TUFrejZWUGxRZnh2WmFMUHNNMG1uNU94SDFLa1A2eGxVQmFLMEFGMERzMDgzcFlJWjZraHdGMElHR3Z6RW5fOUh4RVdOOENlVk9Rc1dMY0pGVmR4clU0Q2tNNWZPYWVpUUJBNkhKRG5SVFVuek5FUENOQm1nSktRLUhtUU5qRzBOdHVyYllMcGQtZXNITFZvSXpqLUZOSGNZaw?oc=5
-- ACN Stock Falls After Earnings. Is AI Eating Accenture’s Business? (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxOS185SjNFeGRva24wRkJ6enFSeWYyNTZnanlPNnRTWE5CT21JUUV6MmdwVjZDOVE1Qk41RDFReWktY1lIbVVuTHZ1SEFibVJ0OVBuaXVUZEF2bU1qdjJyQXZlbUs2QkxrTmVFSHBZWjVtUl9yYURhLVp0Y1ZSMlhuclRFZDE0ZnBRZWJaSXNEMnAyREtvcUN3?oc=5
-- DRI: Sales momentum held, while supply costs pressured earnings and FY2027 guidance rose (TradingView) https://news.google.com/rss/articles/CBMigwJBVV95cUxNZVF5UXhyN1o5eHFCNENYUlJscTNxSHBCaGd1c1JZWWZhbEpPMGlIVGxBd3U0N05Cc0FYbnpKR3BuLWYtampqcmZpSEJnT1JLNGlSRUdrbFYxaHV6dy02Wlo0ZjBKX0dpOEpGS3FYQTlWb1VqRUJnYnpVN2dQd3E4LUZJc1FMS0UyVVVKT1NMWTVYb1lJWWk4ajZxQmFqX0VmWWtCb0lpaWVZNjJKcmdFY3VhcUtOd1NWSTBaUlRTOHd3Vk03TlBsWTBlbUlxaVRxYmp2OWtqblBvbkR4T0FqX0lwcEdhdTEyZjU1VWpBcnA1U0JkRWFhaTUtWXgtY2ExckQ4?oc=5
-- Aden Andersen of Men's Lacrosse Participates in Emerging Leaders Series at Goldman Sachs (Manhattan University Athletics) https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdXlNZS1VYmhYZW1sbFFXT003b0tzYUNOWndZMDg1T1gzR3BOY0J2Sk96cTVHbFlCVHRMajhTOVhwS25LWG1Ra2x6WmlwdWszcXhqS3Z5WG5MU1d0eDh0RVFTWENSNXdPUy1tSE5seUtZckhpN2EtVi1NYkQwZWFEV2NtZjlKS0c5dlhxXzJ5MkNZZlhHeFVhZXN3RFI3OEZUbGFFY2FVemlnUDhyLUpualI4YlFSTVc0TlZfVTZQM3JUc1VKaF9weVAzUFVic09obUZzWg?oc=5
-- A Covered Call Is One Way To Boost JPMorgan Stock's Dividend (Investor's Business Daily) https://news.google.com/rss/articles/CBMilwFBVV95cUxQZjVxOFNGQk94djFrMUhrOVJfWHg5QWR1QldpSVpQamNUcXpQTXBjVDBvTWZoaTNFblNwYUxoc1FfRnpwRjQway1fZGtFZmN0MnNjNEp3SEVZMl9HcWVHcGlCb18yQUdXWFRVeEhEZ0RiUUVpVVIwb3B2dWlTLWtJcjRNV1JiMk40Yms0MFBaVFIxUmlpWEY4?oc=5
+- General Mills (GIS) Stock Slips As Q2 Results Clash With Sales Decline (Yahoo Finance Singapore) https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnZsb0pHTERnck5LMmZiSGotcXB5b19mOHA1cXp2SnZaTDFEME4tOHFjbTlhQm9oQ18yeXhPTDNBbi1Oek1KdnF4dzBMTDBwcmlwakxxcE9Gbk9CWnk2bXgzTHJXUEo2WGFVVjNiT2h2c1ZJdWhmTmdUVEJPbGJobHRsbmg?oc=5
+- Why Goldman Sachs Upgraded Micron (MU) Despite a Lower Target (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxPMGFRZXN3RTdzenNNNjJuZm5xSmFZcU5WNnpvUTVCeFBPeFZDWVB1NEloN1ZPbXc0RFdNclhENWF5NFJfSjRmaFZ0b2ZNMmdoRV94WUNDbVBqdXFOYnNsVXBVbk9HdUlEN1dKWU5iQTBZX3BnZk5ER0VtRThTMEpTaVN1TG45b2c2WTVXaEdhUFdrNDlwOHFJc1I5eWRiMXM?oc=5
+- Watch Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027 (Bloomberg) https://news.google.com/rss/articles/CBMitAFBVV95cUxOXzR2OEhuRmZaanMzdjBuaVI5Vl92d2F2emd1X3pMeUZuWGlRODZOQ0Nnd2N3ZFNiMEVTTElMR3lWWThrN0hMUjRld3IyZzNMLVp0UmllUFVKYWM1ajdNbHJobUcxUmtUN0VfVmhtc1hLOC1ER29DZzhpUmtQUmlnUXAySkE1YXVvbkhrbHh1cWZ5Zl8welJ3b0pWTDNoeTg2SVFkWDV3R3pacjMtZjNFOFloYmU?oc=5
+- Goldman Sachs Raised to Perform From Underperform by Oppenheimer (Moomoo) https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXN5VG5GRUJmNFh5ZWhTN0pzeUVuckxMYjVpQng4VEtmWEpzZnBZbXplWTNrVmctSlgta2Z0Y19hY0o5em4xb2EyU1FaZnZla051NjZUZXBmemVkYzJ4aTBZandUaHQwaTh1RXRrbDI3SjU2eFdDdDhka3dLNXlrMVZSd2w1LXZWajNpTEdUWXVXbHh6TUR4MFRXektOOS11OUIxYVNtb3hkVDNa?oc=5
+- How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth? (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlBEUmJQUFRDV3Z1SEF4aDdDTGJ3bWRIbTZMTjhWUVdDOGVTQXNuUDkyM1E5NlZZaktHN3FwbGJybUZ1dXNSNVB5VDZZcnFrOWd4aF9NcERGSFptSURyVGJtUmhONHBCT3BEeTdFbVU4dnNaN0dxdGFDWUdxaW1va255N2VzMDNoLWZLeldQQWdibGsyd3lr?oc=5
+- Outlook Therapeutics Inc reports results for the quarter ended September 30 - Earnings Summary (TradingView) https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYkJjWnYxLUh0QmZZSVoxLVdXUzRnRTZGV29BUGNCa0J3aTlGdUduYnNKR3MtcV9SaTNNOWx0djJINzlSbDJGQTFsZ2NZNVpHR19qSExUb3pheWNNR0FKaVFQWmMxeFBNT3J0S1B4MUpON3Y3czktZU03UFh0M2FoZEJDRUxiNUN1N2drWEpUZkpoRzVjVGl4WkVfdFlaSFJPMGE1YTlJV1dKb2xRQ2p0a0pyTnNVQU5QQTJWOWVrX0YzYU5TS3dkOU8tQWVsQlN0OTlYdnpwSkJlMXMydlRkMk1nRnJEandzODRLandISWtjdTE3?oc=5
+- Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results (The Motley Fool) https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbjluNW5tcXV5RGZUa0lwQ0tuUVk1UlNpRUpRblM1YjNRcVNWNHFuR0VWQ3JQUFdLcFBFWjZ4WVd2cVFhbV9fX0hmLV90SGpaX1U5NzJRR2VUQ29YdmlXQ0szVnJLSlFwWjkwM0xhX3FRWmNkZkZUaHd0VGlwWktUeFBKalhsTGwwMmpJeURZWGxVYVNlNEVGZUpVTzdGYVFrdzVBeUdsN2NNT0RnTkhjN3pWYzRiSmRtemRtSVR2aXF5NWY3VVZubWthYzJVXzhVQU10QlN1ZC1nbUhaSEdyZW5KWlBSaUJ4RWJzV08wSVB1a0YyZXppUDhlcw?oc=5
+- Watch Goldman’s Chief Economist on Navigating Volatility (Bloomberg) https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXJBazRsRUhfM0JrWFlDSXRrZXpqd0hlN2wtXzdncmNSWS1BWl9tblhvblcxYTZ6amllNm9ESkdaUE45VmY4TGtlUmZzWHpVQlN2cVV4OWdFeW0zR0o5dHNmTEtLZUItdWlmTEpyZzNSc1hRX0UxWGhjOEtWOTZKQjVPb010cFZZdUkxTFpfTHpkdzV5dEdSMGZsbVNSVjUyTmo1SlhiYkY?oc=5
+- How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme (WSJ) https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWVkZ1doTXpPN0VHdGdncWI5LVZ5anFzdzcyQk05bWRfWWFRd3U3TmExR1FmcHlpYnJyYng2UnVTaVNfWnplYzA3X3RfdWRScUxvTzg3UlZ0djdwOHdUWEZ4bnpNcXg0cXcwM2lIV3hVTE9pVWZQMWVBekdxMkExd04zNjhoUDJwX2h3ellWMVpZNmVYNzJBb3Y3QVdGZkt0c0FDclJlTGdlMjF4SDZQV0h1Vi1pb0JiN2doYg?oc=5
+- $140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says (24/7 Wall St.) https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkRnZ2JsdTYtZUdzYzJmdkROVWlQR2hsdkU3MFBwRVV5OVhFMTg2cVBWUlNCazlqTFE0dnlCVWVtSXpEeWNiTDh4WmdGUWRpZGdvUU93NEFpVkZjSjgyUUdMUTdaRTUzdlRIcTlwR1RNZDRhZXhmS2VEU0lxM25HSERZMnBVVHVtN1NzOHZtVzdOaG9PS3RQN2tHcWpidzlIVlFfWTRiakp3TDlYdHNhR29CUHd2dEZF?oc=5
+- Lion Group Holding Ltd. Reports Six Months 2026 Financial Results and Announces $16,777,500 Debt Exchange (Nasdaq) https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2JfaFFzcFR6cEJBMlhLSFhPS0Q3RFVsSEJ5aGVZaXdLeUN6d3BLanVaMFptX1dGT3ZvQndfcGpqbjZPbGdUUU5lcFlmeV9LMzJyNDlMeEphSExPV0JVYlBWYk9QeS1sRHo5S29iUjkzckpEZjRNZHJDOUd2V09HWVZjX1VpSDVGaUd0MzZrM3BXeS1JeVdLZEZYdldsN09HTzIzMGw4R21FclhYTzQwb2hHeXYxTTdQSkR3?oc=5
+- Vinci (DG FP) revises FY26 guidance, now expecting operating earnings and net income attributable to owners of the parent to fall (prev. further growth), citing the French Finance Bill headwind (Newsquawk) https://news.google.com/rss/articles/CBMixAJBVV95cUxObl8xRDctcE1PUzZiekoyRHlZaG9zTXdzNVEyNHp5Sm04MXJZenZURjRNbW9HWnl4Y1Z0c1pidlF6VVNoaUZkRTBoRXhzU2FITVhoRE5Qd29TNkpRb2ZXZURDWjdUNzROYzJqbU8zdl9qcWhNZzE2YmJzYno3TkFHWFBoY3MwWmpqblVUQ2tsejRXb3FvaXBxeVRFdzV6Zi0wTjZJR1Z3NmJnVzJsNGUzZjdYVlpSYnh5VmJabGlfY1dKRWRQOUtPVjlSUzNvdUVxM3prVGlXLUVlbnVMakxTeTlXWi1WX2ZwX3JQUkp0SEhBd214SEFJdk1ILXdhbE5lOG80SVpjUTQyOElpdUYtdjJxV3Z3U2tkSzcwVmtIMTFMLWF6QVBoWUxzM1Y0X0VFZHhZVkI3M3FLZWhHNEtzTXJHYWU?oc=5
 
 ## Headlines: Research
 - Stablecoins, Tokenized Deposits, or Both? (Liberty Street Economics) https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/
@@ -192,6 +189,8 @@ Next FOMC decision: 2027-01-27 (40 days away).
 - Address - 12th meeting of the National Payment System Committee (BIS central banker speeches) https://www.bis.org/speeches/20261217-address-12th-meeting-national-payment-system-committee
 
 ## Headlines: Opinion
+- Opinion | The Fed’s Inflation Target Will Hurt Our Kids (WSJ) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmVYUWY0dEc2bkRXNEVHNU5qMnJ4YXNod1FMUjR0ZzBPTjNTNEhuTXFiY2pkeG45SXlpbDNDZk5sRW9IbnczVUp5QURtcGh5NVVoRU4zSDR3T0tjcUJVR1JWRGNYR3NadEVDbFY5QnNYTEtmdk1RdnZjd0Z3SjMxWVdOaFBXaUtq?oc=5
+- Aikenomics: The economy looks different from Joe Lunchpail's kitchen table (Appen Media) https://news.google.com/rss/articles/CBMi1wFBVV95cUxOam9fY2JKVUJwV29XcjhjdHVLbV9xQVJPamFRWUkzLWpwTzlPVDRUbmlPSTNSc3RJVVZZVWhWSEZaRjM1RlFOX1E2OEhGV0pwZXcxS2QwMUZUZ3ZPeVhtSTFsdEMta2M1VXlrQTZrYzNDV016N09KQmEzUkpndGNQc3lDdm1hZ3p1dEpfaDdaNkxycl9ZMXJSR3N6ZC1yc3k4c3piS3cyS1ZoenZsd0RSZ2dQU3hHVk1nRkxQUHlyc0JtMWMwWEIyU3oxb2dNSUJfdVNtRHJFSQ?oc=5
 - Today in market democratisation: uninhibited Grok day-trading (FT Alphaville) https://www.ft.com/content/b80438e8-2eab-4164-b85b-d9b5fb0b4fa6
 - The AI Winter Is Already Here (Project Syndicate) https://www.project-syndicate.org/commentary/governments-must-put-ai-safeguards-in-place-before-it-is-too-late-by-brianna-rosen-and-ngaire-woods-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 - Will Anxiety Incite a US Recession? (Project Syndicate) https://www.project-syndicate.org/commentary/will-2027-bring-recession-us-economy-by-michael-r-strain-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
@@ -199,8 +198,6 @@ Next FOMC decision: 2027-01-27 (40 days away).
 - The AI Productivity Drag (Project Syndicate) https://www.project-syndicate.org/commentary/ai-cybersecurity-risks-productivity-drag-by-brian-judge-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 - Realism About Baltic War Risk (Project Syndicate) https://www.project-syndicate.org/commentary/russia-war-baltic-risk-is-low-by-carl-bildt-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 - Scott Bessent’s ‘stealth QE’ is going into overdrive (FT Alphaville) https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7
-- The Fed’s Dot Plot Muddles the Message on Inflation (Bloomberg.com) https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5
+- The Fed’s Dot Plot Muddles the Message on Inflation (Bloomberg) https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5
 - Reimagining Gaza—Realistically (Project Syndicate) https://www.project-syndicate.org/commentary/gaza-campus-proposal-focus-on-education-by-liviu-matei-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 - PS Commentators’ Predictions for 2027 (Project Syndicate) https://www.project-syndicate.org/onpoint/ps-commentators-predictions-for-2027-by-ps-editors-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
-- FTAV’s further reading (FT Alphaville) https://www.ft.com/content/e22d578b-9d18-4707-bd41-918a2de5eb54
-- FTAV’s big Xmas charts quiz (FT Alphaville) https://www.ft.com/content/40a3feb8-f254-4c40-8e00-074feba654d1
