@@ -1,5 +1,5 @@
 # Econ Desk snapshot
-Generated 2026-12-21 19:52 (UTC). Source: FRED unless noted.
+Generated 2026-12-21 21:50 (UTC). Source: FRED unless noted.
 
 Fed funds target range: 4.00–4.25%. Last move: 25 bp hike, Dec 10, 2026
 - Interest on reserves: 4.15%
@@ -12,10 +12,10 @@ Next FOMC decision: 2027-01-27 (37 days away).
 - Fed funds target, upper bound: 4.25%; change unch.; as of Dec 21, 2026
 - Fed funds target, lower bound: 4.00%; change unch.; as of Dec 21, 2026
 - Effective fed funds rate: 4.14%; change unch.; as of Dec 18, 2026
-- Interest on reserve balances: 4.15%; change unch.; as of Dec 21, 2026
+- Interest on reserve balances: 4.15%; change unch.; as of Dec 22, 2026
 - Overnight reverse repo rate: 4.00%; change unch.; as of Dec 21, 2026
 - SOFR: 4.18%; change +1 bp; as of Dec 18, 2026
-- Discount rate (primary credit): 4.25%; change unch.; as of Dec 17, 2026
+- Discount rate (primary credit): 4.25%; change unch.; as of Dec 18, 2026
 - Bank prime loan rate: 7.25%; change unch.; as of Dec 14, 2026
 
 ## Liquidity and plumbing
@@ -70,13 +70,13 @@ Next FOMC decision: 2027-01-27 (37 days away).
 - VIX volatility index: 17.39; change -2.99; as of Dec 18, 2026; Lowest since Nov 2026
 
 ## Treasury yields
-- 3-month Treasury: 4.40%; change +1 bp; as of Dec 17, 2026; Highest since Jul 2025
-- 2-year Treasury: 4.81%; change +10 bp; as of Dec 17, 2026; Highest since Dec 2026
-- 10-year Treasury: 4.99%; change +9 bp; as of Dec 17, 2026; Highest since Dec 2026
-- 30-year Treasury: 5.38%; change +8 bp; as of Dec 17, 2026; Highest since Dec 2026
+- 3-month Treasury: 4.42%; change +2 bp; as of Dec 18, 2026; Highest since Jul 2025
+- 2-year Treasury: 4.81%; change unch.; as of Dec 18, 2026
+- 10-year Treasury: 4.98%; change -1 bp; as of Dec 18, 2026
+- 30-year Treasury: 5.37%; change -1 bp; as of Dec 18, 2026
 - 2s10s spread: 0.17%; change -1 bp; as of Dec 18, 2026
 - 3-month/10-year spread: 0.56%; change -3 bp; as of Dec 18, 2026
-- 10-year real yield (TIPS): 2.86%; change +5 bp; as of Dec 17, 2026; Highest since Dec 2026
+- 10-year real yield (TIPS): 2.84%; change -2 bp; as of Dec 18, 2026
 - 10-year breakeven inflation: 2.14%; change +1 bp; as of Dec 18, 2026; Highest since Dec 2026
 
 ## Credit spreads
@@ -87,9 +87,9 @@ Next FOMC decision: 2027-01-27 (37 days away).
 - WTI crude oil, $/barrel: $77.73; change -$1.46; YoY +36.4%; as of Dec 15, 2026; Lowest since Aug 2026
 - Brent crude oil, $/barrel: $83.33; change -$0.95; YoY +35.4%; as of Dec 15, 2026; Lowest since Jul 2026
 - Regular gasoline, $/gallon: $3.39; change -$0.07; YoY +15.4%; as of Dec 14, 2026; Lowest since Mar 2026
-- Broad trade-weighted dollar: 125.16; change -0.04; YoY +4.3%; as of Dec 11, 2026
-- Dollars per euro: 1.0790; change -0.0015; as of Dec 11, 2026; Lowest since Mar 2025
-- Yen per dollar: 161.33; change -0.13; as of Dec 11, 2026
+- Broad trade-weighted dollar: 125.88; change +0.10; YoY +4.9%; as of Dec 18, 2026
+- Dollars per euro: 1.0693; change -0.0020; as of Dec 18, 2026
+- Yen per dollar: 161.67; change +0.03; as of Dec 18, 2026
 
 ## Monetary aggregates
 - M2 money stock: $23.53T; change +$118B; MoM +0.5%; YoY +5.9%; as of Oct 2026; Highest since at least 1990
@@ -134,6 +134,7 @@ Next FOMC decision: 2027-01-27 (37 days away).
 - 2027-01-01: Example event: replace or delete me
 
 ## Headlines: Official
+- Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement t… (Fed press releases) https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
 - Minutes of the Money Market Committee meeting – December 2026 (Bank of England) https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026
 - ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers (ECB) https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html
 - Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework (ECB) https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html
@@ -145,35 +146,34 @@ Next FOMC decision: 2027-01-27 (37 days away).
 - ECB wage tracker at 2.7% in 2027 (ECB) https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html
 - Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy (Fed press releases) https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
 - Federal Reserve Board issues enforcement action with former employee of Heritage State Bank (Fed press releases) https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
-- Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank (Fed press releases) https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
 
 ## Headlines: News
-- 10-year U.S. Treasury yield retakes 5% ahead of PCE inflation report (MLQ.ai) https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzctTjQzcTMxVk9VNlZIU3dPNUdlQm10Ull5b1k2M0o3bU16RXUwR3ZvTnU2cGVuYUhZeVlzdU5DdEt1Rmx1SVBUX0Jlei1YY1FRd2c4Nm1PYy1iMkJoV3NicnBjVXIwdGxkckxTRkxoZEdBUmJSZHllRGJIdEZ4Zmx6bWU4a3o2c1BfTTZnUQ?oc=5
-- Fed’s Favorite Inflation Gauge to Cement Tightening Plans (Bloomberg.com) https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5
-- My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object? (MarketWatch) https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories
-- Federal Reserve wants to wait, but markets and data could force January hike – Natixis’ Hodge (Kitco) https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXM5OEZpeElYUHpQdGo2VjNzcXNIUGNzMWxhN2M1TTI2U2lzeDAxTHdUcFN1bW1EcWJhUWZFeXJ3clNwZklic0tZSTJUdnVidktnZThYYm04MHVuNEdDQzdabWpzZWVNVXpnazRYbm5wWmtGUmlJd2VyTXNGWDE4RDIxV0ppM3VXVUpsZzlNcGoxY3ZURjFJdlZyb1dqVFNqdUp3M1gtZjFwMWNNaGU3MXh3MHg?oc=5
-- Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next? (MarketWatch) https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories
-- Wall Street higher as investors eye AI, inflation risks (Reuters) https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
-- ‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement (MarketWatch) https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories
-- More Epstein files may be released in days. Here’s how it could hit stocks. (MarketWatch) https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories
-- Is it fair to ask a family member for a loan right before Christmas? (MarketWatch) https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories
-- That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money (MarketWatch) https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories
+- Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone (MarketWatch) https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories
+- ECB Updates Bank Policy to Build Releasable Capital Buffers (Mirage News) https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDJDbW84TDFTd3U3czdPM29RMDZJdFlkZFMtT3haTUJTV3pnbFBWVnpSbWJRb3JGYUROam9YeGpJd2JIbTM3ZEVBSVBETzlmZE1XQ0R5U3JCVjdIVXh3N0RLNkMyUlpmT3Zwc21TLUhxZlIzbEZHaFc0TXczdnczVGNudXNzdw?oc=5
+- ECB Warns Europeans to Hold Cash as Cyberattacks Cascade Across European Finance (BigGo Finance) https://news.google.com/rss/articles/CBMidkFVX3lxTE9ab2UtbW01bTdncmdmWjd2Umo1aTNmU0VaX3VqbHBlbVB4VkQwS0hfakpQWFVweWwzWnpsZkVaNmdoYzVFUmN4RWx1UU1fVTNtTUlfQ05rRVVHVVpNUS1hV2lXT1BLd2FYMkN6OS1YeXBGeU9xb3c?oc=5
+- ECB warns of rising cyber threats to banks amid AI boom (Anadolu Ajansı) https://news.google.com/rss/articles/CBMimwFBVV95cUxOM19LRnJELTNMUXpXMGYyaXhGSU9sOVBVSldrd0lBclZUc0Z4a3k5TDZGLTdjNHZNOFl6N2hobGdQQnBIbE5KakowWGpuNDRWRnNfak5Ma2hXVi15U0pvLU9Cd3ZkclVIazJLUkpEeVZPV3JvOE1takVqVHNLdnU4TEotWXpzcmhKMnM1cFh0cTMxemQ3cTBrZGZUbw?oc=5
+- AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers (MarketWatch) https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories
+- US Bond market today: 30-year bond, 10-year Treasury note, 2-year US Treasury yield are enjoying record ru (The Economic Times) https://news.google.com/rss/articles/CBMimgJBVV95cUxPZGZBU0h5YU54UkdYLTFJV2RDUTdNVTVJRXFFN3NOOU01MXR4U3JrMTFxTTFmTzhOOVNneDhpNV9ES1Y1SGJNZy11bGRUMU1fQmhWcU5uRVpCZ0NLQTEyeWdHYkJsTVppdGMwdFVyWG5DM2Rra3BiVGlpa2hRV004MWhWSFZKSzZra3BZaThPMkl5SEswb0VfMFRzWi1abFM5X1FoaEJ4RzZLOTQyWHRvcERSVU1PRGlDOXhHMVNqaHRFdFR5aXpfZnhZdGRMVElYZl9JbUZzaGdYc1RoQkN5OHd1dElDb016OGJZYWtZV0R0endLN2lyYW9hcTBEYjVpb3NNSmRoTzB6dWF0bm5BWGxhenlkbGhtYlHSAZ8CQVVfeXFMUEdNUUh0TVR1b0EzM2J4bmFlaUM1THFXTnVwNnJqdzJZVGFxTWRSemdVNl9RX0RxX1NSYmJXeDRGa1MtU2lCRnJDUnRPNUFTS2Rxd3lCbWpDQzloMUEzdkF2dmNpRlR2alZKaURtM3NwNDNTMHhCVU9WeVJ1Z2lNb0lHUDRPNnZtVVJaQXRWc29idF9QbGFxajg1azcydmtYVHFGRXVHOEtIWHVqblhMM3M2LXFITEhLdUtUT1FHc3I0OW1Ca0hiV21vVXVieFA1bWd3Vno5akRIUGk0cmdKOEZ2TkJNbjh0MlFqWHlhVGw2bTcwdmlxLVpjakJlcjk2dmtzRUIzbVV5Vl9Cb0ZWNk51ZEpNNnE5VFA3c0VkOGc?oc=5
 - Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches (MarketWatch) https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories
-- ECB warns people to keep emergency cash at home as cyberattacks surge (France 24) https://news.google.com/rss/articles/CBMitgFBVV95cUxOWkwxcHpsTHlnTEozdkl6Rk4zVEVpQXNGRmN6Q0lTM1Mza2JRenhYczRHN0luNFhuU0IwMEstSTkzVWlrQlEzandOZHhWd2htWHRDMVVFVk1yRHFGT2lLRGItMkpnaU9SZGktNzVwTldrUlNSazdzSGxhV0hIWWNtMG1EdlEtT3o0UkZEWjR5dGtfSXJoLTNyV2todWhmRkVIODRTckhJeUd5UzBzZGE5Z1MwMENhdw?oc=5
+- New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists (PYMNTS.com) https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWNqNTc3V3VSel9hQkwxTFYxQ2FBU05EUlNvUXBNdTdjZi1DMmRvbDlsbnp0ZlBDZTRSVUxCZjRDYnU2YnlWYjBUX2dUcENqeGdnb05JSmlFV3VNNjBvSGhZTktXcVA4TGtNVllRRnp2b0h0MGhpalhETFFSc050U2VIR0c2N1lYcm9Ic29aUXpYXzlFWDlEcTR1TXRQMGdEN0YxSHUyT1dYWXptMk0w?oc=5
+- EUR/USD forecast: ECB set to keep door open to further hikes in 2027 (Forex.com) https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnlQLWhuX3dXZmNYMHRmRVVMN1FSZzZmNXVEQlRoLU9DQTVtRXdVSm81dUF5Ni1ya0dDbUdVcXRCNWlGZE1sWDE3Y2gyNXNXMzQxYzYzOHJadllEU0N3VEhyMHJJM0NCeWs2Q0YwOFBPdElCbWhPUmlLUll1MkpfSGpSVjBFWC0xcWRpbFBmdV9sNHlhc2NRTzROcTVUY1lNS1E1emN6ampMYTQ4ZVA2ZQ?oc=5
+- Fed’s Favorite Inflation Gauge to Cement Tightening Plans (Bloomberg.com) https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5
+- Fate of Fed's rate-projection chart uncertain as Warsh retools public communications (Reuters) https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5
+- Japan Raised Rates. What Should U.S. Gold Investors Watch in the Dollar? (GoldSilver) https://news.google.com/rss/articles/CBMiigFBVV95cUxPX25LRlQ5VVZ5dmg5bW9odk1LRkhXdHZ5U0hobDk4QXVCZmNtVG5yc252cFRmZW1iMHFMZ0ZYUnhCWVhVaFBfN3BVbG90VDZEcGN4bDU0MEFlLUx4LXpPd2xjMk1LQmMyLVE4TndnVVowVTE4TkRlZ2ZsdHFuQmo5M3dCUmVlMy1ZVHc?oc=5
 
 ## Headlines: Companies
+- Her $250,000 CD Matures in January. Here's the Monthly Check JPMorgan's Ultra-Short Income ETF Would Pay (24/7 Wall St.) https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV0R3dk1laEd0cVdyX2dEVHNnUUNmZXBla2dCRHQ0c05zb3dKU09raDIzVVhpSWpGRlRSZWxMWTNrNzl1RjZKS3V6bnI3VWJTTjUtQXRtYVZfVDRROTFsbmVNc2lSdmZWTEJPSEp6NHdKMEZkX0dSTjgxbEFhbkdkWElqQ0hmb21wZGF5aXltbEdmcm9FbHBpdG4td1JPeHlZLXFxOWw2QUU2Q3ZDemFxcXQ4cm93V2JOaUx3QTA2RVlSY1BZQ1JWT3lpMGE2ZGZocmYtNnhwZkJXdVJKcXdXVw?oc=5
+- RF Industries Q4 2026 Earnings Call Is Live (TradingView) https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWtQZFVsVFZYbnJWRnExUkY2WF9mZzlvaEIzajBJWUtnVktOdEF3bzFsZXBMdEFGSFJVZ1piZGxnUzJBODdiZVg0MkI5M3pyN0RNc1NfOFFEbU9CR1UwQW1mZ0UyeUNqeHJoZTA5S3NjcGFKeDZ5bUxSbGd1OFJyLXhxd2dkZkd1cUNFckNBTXUwV1dEMHN1SU1fMkozZEoyVEx1RFZ1SThsZnVzRWdTSUZn?oc=5
+- AI Chip Financing Is Key Credit Challenge of 2027, JPMorgan Says (Bloomberg.com) https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0xTRmxZd3VwVXc4dUFDTEgyMWVKcFI5U1pQZzNacW04bzJ0VFpyMXg1RVdnS1MySk5zeGdScXQ0M0lzdzZmM0plSFJ0MEhHU3ptQ0tBWlZWSkQxNWx3MGJvSGl2UGE3bi1lVXFSMGlxOGQzMVBiTlM3N0U1bVg0cm5wYWJPQzFQOTFJVXNPa3dqa2RZam8wWURIZHJqVkZGN3BkTnFsMm1fNjhCTHdJeGp4MGo?oc=5
+- Bank of America (BAC) Just Gave Investors Something To Think About (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxPWU5ac0lEOWZRSzNMQ0RIZGxqRlZRUW0zcnJ2YjhrbHBGSUs3RmVMTjJlQl9NZkFuWXE2Z3FxcWxRTEM3dkxuRlJlWGJ5b1ZpVzVaT0FSSDBCTDRuMk5uNklOalc0bG1PMnNXT0llTFJsUG1nQTU1dFVmc19UWFljQzFqVFByX2MtRlVndThIX0JHTGpsUXc?oc=5
+- Weekly earnings preview: Paychex guidance in focus ahead of Dec 22 report (Investing.com) https://news.google.com/rss/articles/CBMizwFBVV95cUxQSEZ6WjZBcmJqTFdVdjZxTWQzZ1BxZzFCaURDcDgtUXZmelpEbmRLRTQ1bVUtTDhva1FOU00zVDl4bTY2akxfV0huUGFWV1YtT0RrYkU4enZkdjREM2lNV3p3bHozY3IwOVd1ZHYtWDIxRVJkajJJS3FaVmtYNzVFd2x4QXBEMDN0RUpNNHRLOElydXJic1llXzZIaGJsMXJwcXV4cXhuQUJpYlFHdDdvRE1wZVBzZXNjZVVEM3ZIVGNoVmNRbkI4UHpaV09rRDg?oc=5
+- Capital One to buy Cars.com for about $993 million (CNBC Business) https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html
+- RF Industries Reports Fourth Quarter and Fiscal Year 2026 Financial Results (Yahoo! Finance Canada) https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHFPRXhqTk5tTC03SVg1ZjNoekxQQWdJbmVNdUtqc3Vab1BHeW4yNzYwM2QtV2VwVEFOLVNXSmRZeFZ2LXJESHFCN3A0MjhXdE9meC1JdXVlbndZMkpuRWw5YUd1OWdrVUFNMmRsNFR0YmJBcl9va2FURzh2Sk1ULWllaEl6R2FxVXk4RGNR?oc=5
+- DIAMONDROCK HOSPITALITY ANNOUNCES FOURTH QUARTER AND FULL YEAR 2026 EARNINGS RELEASE AND CONFERENCE CALL (TradingView) https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUEZvR1Qwc0dwYkRRdVFEME1QZi1TVE1IME1HNVk3UHMwckNOZGpnWmZMU045Mk1nVEpEVTN5S2FHZC1tYm90Y3ZnLVB6WTlIWUdvZjNMSVJncWJHSHdreGVrZlVWTWxjMDE2YmpRRDBIVVJDSUcwXzZkV1NlTWoxR3FtWno4dldNVXMxejNrc1A0NGRzZXhwak5yNzk1eThHTTFLd3ZqNXlpWVNjQWNmdTd0QXdQRjBzTXV0aDNkVFVXbDUtLVJQamg4SWNSQzk5MDB3VHRuTHh2WEZyS2QwdjN6QzZUWFNPb1hZMWRKcHZEelgza1RlTw?oc=5
+- JPMorgan extends blockchain deposit services to Japanese lenders (TradingView) https://news.google.com/rss/articles/CBMixwFBVV95cUxNRHlkdENMZnRLV0xCNjhyRWt3ZkkyQ1dvOXl4X1hTdzN2WUR0Z3phaWNkWnlQc3pFVjRwa0NaSWNLNlJBLTFSVk02bmloc3U2T0dzQWdITnY2aUtvNFRHRThNQXd1S1lIclhHUVgzY3RUMXEzN2w0NDVwLTFWR3NwMldiaXBHRFVaeGVpWmRoalpwLXVFZl9PakNhT08zZGZXeEtqSWpNSVo4V3dYMVNKZlhyV2VJTkMxcjNlcnlabzhhcFpodHFJ?oc=5
+- GM Stock Jumps On Goldman's Auto Profit Call And Nasdaq-100 Debut: What's Going On? (Benzinga) https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMlIybkN2dGE5OU5lM1ZURHV3WE0xRWdpQzJUMGZITm02d3JhMklGM3FNY3dKdWhTNEM1UGdhU1BCTHM0dGRibTg5cG0zb3dock1kQl9ESnpiZWM0cVAxTGFmMzAyV1FVT3hrd0RQNGJVb1NRMHQtdDRRVnlXczd0WDVoOWhxcG43V0FXWWpEdVh6WDhtdnBPUjdGYm52emxveDJ2MXAtWkpwZzZ0OGNoVGVyTnJPQWgtTnFYTHNPT0FZTEFudzJxa093dWhManNqOWdtWHR4Yw?oc=5
 - Bank of America to reshuffle York County branches amid broader expansion plans: filings (The Business Journals) https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0hxZVViRDZ2TnlkYk9SMUdiMG1nYlVsOUFJZEVyWVN5OW1kcnhQeFJwV2JxUDI3ZE9MVk5HSllnVEdGOEtnNjRaOXZMa1BiekNCMnB2cFFOcHVJZ21kdFFpc3poc19TNkJRa1Njekl3ZU1BMWFvQjVkWF9tVnpxMndGVGRJUExDOFd2blNMTmZxbmRRUWhNdTVuekVUTXY4Ynh2S3YybmphZmp5Vnc?oc=5
 - JPMorgan Chase Bank, N.A. Stolen Credit Cards: 920,084 Recovered (SOCRadar) https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhLMWpXc2dvVFVSRlFWVnJWUDFvMTcwVkpEVDlieV9VaFNTZ0tqemN1WW9WWHgycHdWTzRDbjRqYXhGRm9UQ21vdHNkQWhTSld6MTVKcWIxNXpGdnVzMXh3bk01a2lTcGNpZTE2alB2ajVLRHVjMjZYN1ZFR0ZFRkV4UEU?oc=5
-- Guarantor: JPMorgan Chase & Co. (StreetInsider) https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzNpaHhvXzk3SWdpdmVPeVlZZ0lOT0JEeEtON25mY0cza3BsNUlTYTJPZ3FOSGhQaTdNeUd1T2JkcWhnQk55VFlDODJNQkRMRlJ4WG5seHhtNW5fNEhGdzhWR1RGQkk1U0dJYVpZYTdVSW1JckNCQzFlNmp3VjRuYTUyNVZ3SWVZanBTWWhfOEpMclNnandNcWpR?oc=5
-- Truist Financial Schedules Fourth Quarter 2026 Earnings Call for January 20 (FF News) https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVBnazNuRjkwZHd3UmlJVXRvUGp0UE1iSnhKRzlNTlZLbm1uandGNEhLakRCc3M0SGJON3ZPbk44TS0zWW1mcUNRYnhpd256VEhOdExqQWFralRLMVVpaEhmWGRvQ2QyS1NPSFlaV2NhNXd2WDkzaHJPX2JWTUE5RlVSdVlmNm1SR0hWbXZoeDNUSjUwQnc?oc=5
-- Goldhills Holding Ltd. Reports Earnings Results for the First Quarter Ended October 31, 2026 (www.marketscreener.com) https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV2tkbGtfdlp0SFl2TUxoUG9OUkhmTThaTTl5Z0lrZXdZRlpQYlFTaVFHY0N3QUx6RnlWZUppTHNTanF2ajhrZ0c2WlVXTlFkVGkzU0UwOF8zdW9VV284MjhvalhDaTE1dWxXTXNxZ3Z6QzFTeEYxdUpWSGtJVWZqV1ZHR2ZPN0FqMEdHUDlHZTBPUlJrWEJlUlUyemdtbHFFaFZuUXZVRVhWX3V2VUE2OXlrZ2c1VVZLWng4M2s0UW1vZXVmUFhPSWF4Y3BzUWxNZ1V6TEFLUGI0U3c?oc=5
-- Citigroup (C) Stock Still Looks Below Fair Value After Its 136% Run (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxOSjdnekt3dHNyaDN2MFBDZHU3TGJQWUR0dy05ZkY5emxMWjIwczQ3NHhGZEs3Z3lCZm1HRWEyajRFWHZtd3NHNnpYWU1xSGl5ODBhUUFxa1lCTEt5UXZqQzk0QXpUWC04NU42bGdGb1QtYXhGTXZTa2tyZlhGSVRzWDRiZEY1UlNLbUtUWmlHZEl0S0hHMXBfMGZB?oc=5
-- JPMorgan is bringing its blockchain payment network to Japanese banks – Details (AMBCrypto) https://news.google.com/rss/articles/CBMiogFBVV95cUxPVDNpQ05lUGRiaEVmZUtsVDBCaTVlWGFONkIxV3lCbFhMMFJKVVhmYjl2M3VPR0dpZldfN0hTcUtVV2FnZEdpYklpemVOc3ExS191WlNENE5vZkxfYzc3ejY3RTFsaS1xb0U0MXdMUS1EZmNEbUY2N1N5TVFlOVM5Z0ZYMjU4eEZpenJGcmtuME1pc0JqWkpYdV9LNjNQY2dTdGc?oc=5
-- Fox Tungsten Ltd. Reports Earnings Results for the Third Quarter and Nine Months Ended October 31, 2026 (www.marketscreener.com) https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZmtGajJwcWQ5cDdmU3pMbXcyNi1PTzF4Y2xRc05lN3JIT1BNZTVTX3lmNUo4TVdtOExYMGtZRXQ0Tk9GU1B6djE5LWlIdVNMNUp4dFRVSXFqV3lqc0VjakxJOG45MXR3SndGX0lhNEFFcC1iZDRFc0IzeGtqamY4MDBjTFVWZVBvWHFnWU1MMHRfTUhkNjRRNW5PVmxEc2swVkRvZWRLb3Q0X2JmMUQzblVLZDczYXNOVmJUeDkwQkM5bjh1cng0SjhNT2NrNC1EREJuZzJkQzQwdld4amZkLUJBaU9aVzhud2NmQ19ZREdCbmYyTXIyWnhoa25mX0RlYTlFNHlmVF9GVTRfU2h5RFRSeEJLYjVwNkRtN3RGS3d6S2FqMWtKQi0zOGRUMzBmcEkwUDhvV0FYdld2NWNnbXBpNVBLcFFQR0NyTlU2RW56cFVJS01QM0czM0I?oc=5
-- Bronco Resources Corp. Reports Earnings Results for the First Quarter Ended October 31, 2026 (www.marketscreener.com) https://news.google.com/rss/articles/CBMi2AJBVV95cUxOOWU2WjhmVnIyQWlCbHhyVFJwbjloOUM4emZONllBNU1jdjIwanMwTWpzUDhDM1pfZ0xaQU5VejRWdU5OUFkwYU1IdFVubGlfRXdTNE1Kdjl0RE5SZFFiaXE4Zjl3Y3NzcXZrNFlIWFhEYng3OEpUSTNaTnZkdFI4cDNrcWY2a25jM0JzbkNmY0JfVlJkUm5MTThDY1g0UnJtb2xXWFRWQlpjUFJxTlV3aGhyOEtZZktjeE50TmNwSE1uVUpDOHo1YTNHcDduazdKU0hQWHlOSVhzMHJIbHFPZC1RMEhZa1YzTjFULW5IeUhualhCOFR3MnpsUU9zNFlnZjdPWWpEeThkaDlmYnZTakI3R2NEcTR3S0JReThVelYwcGRMb2V2NG9URjVYQllTcjBnTTJ6bXlfMUgzYzYzeDNXckQtWVZOS3YxRWlxeklENnhfTFBCNA?oc=5
-- LogProstyle Releases First-Half 2027 Financial Results (AlphaStreet) https://news.google.com/rss/articles/CBMijAFBVV95cUxOUUJjSEh6Z1ZqdGZ0ZEh3ekNiQmJTa0s0UkZoemRQbXNWQmhfbzREMkZ5OWxrZS1sWDVKd3kyWVZTQ0VEWGZoSlhsUkdRZlRoQnlJWExFSUhwQ1FWcFk2TjRDaGpieTE5cHZiZmN1Tzd5ZXpncjdGeG5GRnhjYXlkZmduUVV0U1B2OVpLV9IBjAFBVV95cUxOUUJjSEh6Z1ZqdGZ0ZEh3ekNiQmJTa0s0UkZoemRQbXNWQmhfbzREMkZ5OWxrZS1sWDVKd3kyWVZTQ0VEWGZoSlhsUkdRZlRoQnlJWExFSUhwQ1FWcFk2TjRDaGpieTE5cHZiZmN1Tzd5ZXpncjdGeG5GRnhjYXlkZmduUVV0U1B2OVpLVw?oc=5
-- Could Vistra Actually Climb 47%? Or Is Bank of America Totally Wrong? (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxPSUYxeEN4OGpqTjJrc3pfYUJCc3FibENiT0EwLVV6WDFGdS1UMHF4OW5FbjhWNVFFTUVqRTIwS3VoVW9Fb05Ubk81a2dmRGZrRERid3pvVDhidzNSLVNWZzdSNV9MM044VVB3YzZuOUdXTmJKTllSUjdWNEtKeFBwblIyUHViRjNRMmFvN0hfR25MZ0Y3UTFBSXFuTQ?oc=5
-- Elon Musk's SpaceX Could Reach $500 in 2027, Says JPMorgan. Here's the One Shift Behind the Call (24/7 Wall St.) https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa3hzZlB1dG1zM3Z0dzJZRDVhY1REYkRvSmZXWU04X0ZvRHFCb1JVbmJIYlp1OTdlRktacERfM0V6dHlyaEgwX0RSTWJ6b19NRTdmRDAwSW8tRDZsc0wyV1RCbGlzLTUxU2Z4S2Rta1o1b3NHYWhhRFliT2JGT1Rib0RrN2d6ZkVoWkJXbTkxODFtN1EtdlZvQjRqZ0k5SE00OHBBLWVnbmRkUjFMTTVYZGZrS3pJT1BkUmc2a0ctOXpNNG41WEkwRzg2STdGLTRz?oc=5
 
 ## Headlines: Research
 - Stablecoins, Tokenized Deposits, or Both? (Liberty Street Economics) https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/
@@ -181,13 +181,13 @@ Next FOMC decision: 2027-01-27 (37 days away).
 - The trading room at the Bank of France is 100 years old – “100 years at the heart of the markets, building trust” (BIS central banker speeches) https://www.bis.org/speeches/20261218-trading-room-bank-france-100-years-old-100-years-heart-markets-building-trust
 - We have kept the policy rate unchanged (BIS central banker speeches) https://www.bis.org/speeches/20261218-we-have-kept-policy-rate-unchanged
 - Creating Tokenized Money (Liberty Street Economics) https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/
+- Undiscovered country (BIS central banker speeches) https://www.bis.org/speeches/20261217-undiscovered-country
+- Welcoming remarks - Establishment Ceremony of the International Chamber of Commerce (BIS central banker speeches) https://www.bis.org/speeches/20261217-welcoming-remarks-establishment-ceremony-international-chamber-commerce
+- Address - 12th meeting of the National Payment System Committee (BIS central banker speeches) https://www.bis.org/speeches/20261217-address-12th-meeting-national-payment-system-committee
 - Introductory remarks - Financial Stability Board outreach event on the Consultation Report for Regulatory and Supervisory Modernisation (BIS central banker speeches) https://www.bis.org/speeches/20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory
 - Cross currents in the US economy and outlook for monetary policy (BIS central banker speeches) https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy
 - 60 years of the IEOM (BIS central banker speeches) https://www.bis.org/speeches/20261217-60-years-ieom
 - Financial stability in the age of AI (BIS central banker speeches) https://www.bis.org/speeches/20261217-financial-stability-age-ai
-- Undiscovered country (BIS central banker speeches) https://www.bis.org/speeches/20261217-undiscovered-country
-- Welcoming remarks - Establishment Ceremony of the International Chamber of Commerce (BIS central banker speeches) https://www.bis.org/speeches/20261217-welcoming-remarks-establishment-ceremony-international-chamber-commerce
-- Address - 12th meeting of the National Payment System Committee (BIS central banker speeches) https://www.bis.org/speeches/20261217-address-12th-meeting-national-payment-system-committee
 
 ## Headlines: Opinion
 - Opinion | Hate ‘Christmas creep’? It’s better than the alternative. (The Washington Post) https://news.google.com/rss/articles/CBMimgFBVV95cUxNU091bXRNMVJEZFRLeDBicTVsMDA1ODY1VlR2YlFNTkdBd1hSNDJjV0kzbzVWbFZfaWtldzdnRi1sXzFlU1RpZzUzUHdQQURub0E4WExqZ01fT1BvX3Rnelp2QUk1S0hMNTE5UGh6ck52dmJieVZpa1FxNVJiU0VnanlXNjVWYV9FcmF6Q2tpNzdrZ3JSLXR2Z1dR?oc=5
@@ -198,7 +198,7 @@ Next FOMC decision: 2027-01-27 (37 days away).
 - How Hyperscalers Could Help Cut Methane Emissions (Project Syndicate) https://www.project-syndicate.org/commentary/data-center-hyperscalers-demand-for-natural-gas-leverage-on-methane-emissions-by-georges-tijbosch-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
 - FT journalists pick their favourite non-FT articles of 2026 (FT Alphaville) https://www.ft.com/content/3ea0ff6a-23e1-415e-9b4b-a48f07b3dfbf
 - Act now to avoid an AI sudden stop to the economy (Financial Times) https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGtDME9SVGFsYXVoRlU2WmxFb2VKZWlLbVRCa3dseFBmLVc0U1NxdGtna0JKNXJUemlueHh0TENyY1NRUjlydmV3NzI0cWNJRzRLam1IelgyX29zb1ZLSVlFZjExY0dHc1lLQVNRYUxPcVdBaGJaUDJpNTJVMkRlYmNXek0?oc=5
-- Opinion | A Federal Reserve for Main Street (WSJ) https://news.google.com/rss/articles/CBMijAFBVV95cUxQUnQ1T1VjUVctMlpKRnRmc2R2d05pVzB2eUFjSEhQNThUbG1hdWhLc1BWZzk1UjJjSmxJMDI5bGZxbmt6akhfV2R2OUdBSW9sN3NUQTJSc0FQN1QyQUtWb0VCcFlEcVpjRDh6VlBYa29rX2ZOMlpPQ2liaGpVSFFLWVhEV2ZkSEFUVFZETg?oc=5
 - Democrats ran on affordability. A poll shows NC voters remain skeptical | Opinion (Charlotte Observer) https://news.google.com/rss/articles/CBMicEFVX3lxTE9NX3RNWE1xcGIyMWZueHFUSkF3LUR1c2MzZzduYy03ZG1SelY0MWZTbjhYYUFkWXFLb1ByQ2ZVMUYzUmR2MzZnZDVEdkEtaXFIWHk5QU5MY3pRLUNWODhTU0ZZTXdaS1BQU1ZEQ2RKS3DSAXBBVV95cUxQR1hzM3luYmxkRUxGMUlhMWdvVVplNXNFTWZqZWpiOFhCWGVMaVJGTEQ3ak1uUTdYQmhhTGJpSTNhajY4MlpRaUVyVFU0Yy1tU1VCMDktLWNScVZNTDRoWDZjZEM4SncxQmktazU5d2l6?oc=5
 - Significant risks are facing the economy in 2027, but momentum should limit the impact | Expert Opinion (Inquirer.com) https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWZEMDVTdHkxa3llYW05NV9Jb215U0FBS3RSTHB5ZVBudFJfbV9HcEhMUDFSZTJ6Sk5uSExtZzdZVTFFT0sxQnJhUzE0b0JPYTFzV05Oa3ZBUzVQQW5hQlJsZjdfdXlOMHEyTHdQb2FCaWtCT1JBclFTalVneW15NlhoOA?oc=5
 - Opinion: Should Utah keep paying for school lunch for working families? (Deseret News) https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGZpSHAwLTRfdENYeU9DY2JzdEltQzQ3c3F3Z0EycElKTDdsTEJHdlMxZGcxcE1IWFRSWXpQamdnalVZUnZIbnZjRmRzWjhFNWNxaDBNVDJMaHlSOXd5V0kyRFRIdGpKb0tsUDF5U3Z5RTN5MTJHc1dMUDNYdWtMSV9NUW1jVTA4S1hTVnpwTE40UQ?oc=5
+- Aikenomics: The economy looks different from Joe Lunchpail's kitchen table (Appen Media) https://news.google.com/rss/articles/CBMi1wFBVV95cUxOam9fY2JKVUJwV29XcjhjdHVLbV9xQVJPamFRWUkzLWpwTzlPVDRUbmlPSTNSc3RJVVZZVWhWSEZaRjM1RlFOX1E2OEhGV0pwZXcxS2QwMUZUZ3ZPeVhtSTFsdEMta2M1VXlrQTZrYzNDV016N09KQmEzUkpndGNQc3lDdm1hZ3p1dEpfaDdaNkxycl9ZMXJSR3N6ZC1yc3k4c3piS3cyS1ZoenZsd0RSZ2dQU3hHVk1nRkxQUHlyc0JtMWMwWEIyU3oxb2dNSUJfdVNtRHJFSQ?oc=5
