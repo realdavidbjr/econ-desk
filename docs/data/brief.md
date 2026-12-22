@@ -1,20 +1,20 @@
 # Econ Desk snapshot
-Generated 2026-12-22 03:20 (UTC). Source: FRED unless noted.
+Generated 2026-12-22 17:37 (UTC). Source: FRED unless noted.
 
 Fed funds target range: 4.00–4.25%. Last move: 25 bp hike, Dec 10, 2026
 - Interest on reserves: 4.15%
 - Effective fed funds: 4.14%
-- SOFR: 4.18%
+- SOFR: 4.17%
 - Reverse repo rate: 4.00%
 Next FOMC decision: 2027-01-27 (36 days away).
 
 ## Policy and money market rates
-- Fed funds target, upper bound: 4.25%; change unch.; as of Dec 21, 2026
-- Fed funds target, lower bound: 4.00%; change unch.; as of Dec 21, 2026
-- Effective fed funds rate: 4.14%; change unch.; as of Dec 18, 2026
+- Fed funds target, upper bound: 4.25%; change unch.; as of Dec 22, 2026
+- Fed funds target, lower bound: 4.00%; change unch.; as of Dec 22, 2026
+- Effective fed funds rate: 4.14%; change unch.; as of Dec 21, 2026
 - Interest on reserve balances: 4.15%; change unch.; as of Dec 22, 2026
 - Overnight reverse repo rate: 4.00%; change unch.; as of Dec 21, 2026
-- SOFR: 4.18%; change +1 bp; as of Dec 18, 2026
+- SOFR: 4.17%; change -1 bp; as of Dec 21, 2026
 - Discount rate (primary credit): 4.25%; change unch.; as of Dec 18, 2026
 - Bank prime loan rate: 7.25%; change unch.; as of Dec 14, 2026
 
@@ -64,10 +64,10 @@ Next FOMC decision: 2027-01-27 (36 days away).
 - Empire State manufacturing: 15.9; change +8.1; as of Dec 2026
 
 ## Stocks and volatility
-- S&P 500: 7,301; change +105; 1M -0.3%; YoY +7.8%; as of Dec 18, 2026; Highest since Dec 2026
+- S&P 500: 7,349; change +48; 1M +6.3%; YoY +7.5%; as of Dec 21, 2026; Highest since Dec 2026
 - Dow Jones Industrial Average: 49,800; change +225; 1M +3.4%; YoY +3.5%; as of Dec 21, 2026; Highest since Dec 2026
-- Nasdaq Composite: 24,888; change +468; 1M +1.9%; YoY +8.2%; as of Dec 18, 2026; Highest since Nov 2026
-- VIX volatility index: 17.39; change -2.99; as of Dec 18, 2026; Lowest since Nov 2026
+- Nasdaq Composite: 25,017; change +129; 1M +10.6%; YoY +7.3%; as of Dec 21, 2026; Highest since Nov 2026
+- VIX volatility index: 17.00; change -0.39; as of Dec 21, 2026; Lowest since Nov 2026
 
 ## Treasury yields
 - 3-month Treasury: 4.42%; change +2 bp; as of Dec 18, 2026; Highest since Jul 2025
@@ -80,13 +80,13 @@ Next FOMC decision: 2027-01-27 (36 days away).
 - 10-year breakeven inflation: 2.15%; change +1 bp; as of Dec 21, 2026; Highest since Dec 2026
 
 ## Credit spreads
-- High-yield bond spread: 3.65%; change -6 bp; as of Dec 18, 2026; Lowest since Dec 2026
-- Investment-grade bond spread: 0.97%; change -2 bp; as of Dec 18, 2026; Lowest since Dec 2026
+- High-yield bond spread: 3.57%; change -8 bp; as of Dec 21, 2026; Lowest since Dec 2026
+- Investment-grade bond spread: 0.96%; change -1 bp; as of Dec 21, 2026; Lowest since Dec 2026
 
 ## Energy and the dollar
 - WTI crude oil, $/barrel: $77.73; change -$1.46; YoY +36.4%; as of Dec 15, 2026; Lowest since Aug 2026
 - Brent crude oil, $/barrel: $83.33; change -$0.95; YoY +35.4%; as of Dec 15, 2026; Lowest since Jul 2026
-- Regular gasoline, $/gallon: $3.39; change -$0.07; YoY +15.4%; as of Dec 14, 2026; Lowest since Mar 2026
+- Regular gasoline, $/gallon: $3.32; change -$0.07; YoY +14.8%; as of Dec 21, 2026; Lowest since Mar 2026
 - Broad trade-weighted dollar: 125.88; change +0.10; YoY +4.9%; as of Dec 18, 2026
 - Dollars per euro: 1.0693; change -0.0020; as of Dec 18, 2026
 - Yen per dollar: 161.67; change +0.03; as of Dec 18, 2026
@@ -112,8 +112,8 @@ Next FOMC decision: 2027-01-27 (36 days away).
 - Everything else: 60
 
 ## Calendar, next 14 days
-- 2026-12-22: H.6 Money Stock Measures
 - 2026-12-22: Nonmanufacturing Business Outlook Survey
+- 2026-12-22: H.6 Money Stock Measures
 - 2026-12-23: Debt to Gross Domestic Product Ratios
 - 2026-12-23: Gross Domestic Product
 - 2026-12-23: Gross Domestic Product by Industry
@@ -133,6 +133,7 @@ Next FOMC decision: 2027-01-27 (36 days away).
 - 2027-01-01: Example event: replace or delete me
 
 ## Headlines: Official
+- Bank of England statement: Persia International Bank Plc (Bank of England) https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc
 - Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement t… (Fed press releases) https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm
 - Minutes of the Money Market Committee meeting – December 2026 (Bank of England) https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026
 - ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers (ECB) https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html
@@ -144,41 +145,40 @@ Next FOMC decision: 2027-01-27 (36 days away).
 - PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market (Bank of England) https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market
 - ECB wage tracker at 2.7% in 2027 (ECB) https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html
 - Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy (Fed press releases) https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
-- Federal Reserve Board issues enforcement action with former employee of Heritage State Bank (Fed press releases) https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
 
 ## Headlines: News
-- U.S. Treasury Yields Surge Past 5%, Fed Rate-Hike Bets Mount as Gold Falls to Near Three-Week Low and Heads for Worst Year Since 2013 (finance.biggo.com) https://news.google.com/rss/articles/CBMidkFVX3lxTFBQTG5aQXZnbVNMRUtkX1JfR2U4cEpvTkJyZTRNR0xPT3ZmUm50dTYyajdrbjhtSUpNZmRxdk9iZkZvZUJrMnZBRWdydkFaQ1FMX3hWMG14cWdOM0I5Ujg0M1RfZTBBbC1xTWdLTjdDUGVhYmVLWFE?oc=5
-- China's record-low bond yields are stoking worries of a Japan-style stagnation (CNBC Economy) https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html
-- ECB could raise rates again as soon as March, says Goldman Sachs Asset Management (investingLive) https://news.google.com/rss/articles/CBMivgFBVV95cUxOM3AyVHBwWFljaDZyTkhNeTRSa0hCWDR6VktHMmNEZEtCQjFXOXR6dnFMV0NUSDgzYVhZUVFPbHdVLVVGTFZ3dmhmbUpyazFzWFdQS3V1d2FaMVJZUk5iWWEwSThCWVROdDhDaG1oZTMxcThQUW0tU2FOR1dnYmJESzZfSXdObm1DWVl5MzFVMFE2T1ZWbGlNTFAxd2dnYTI3bFlaNVdDWVV4Y0lmdG5mRk15UmkxUGZ0ZjB4UDhn?oc=5
-- Is it fair to ask a family member for a loan right before Christmas? (MarketWatch) https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories
-- US lawmakers vote for sweeping controls on AI chip exports to China (FT Global Economy) https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1
-- ECB Says Bank Cyber Incidents Doubled to 90, Warns of AI Risks: how 10 outlets framed it (NewsCord) https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFFtTGlhMjZzamtENW1UbkN4NXdPclJ4a3ZIODNQQWhIWExqVTg5UVlIV3Z3MnhyWmhuWDVoV3BXYUpaY0lvQ2VTTkVZNWhxbFdWUTlvdTNLX20wczdsSEJSa1hGbWRVbjIxSUVyVGJUd2RRR1NybGpmVG9kOXRWQlo1RUNlSUN0STlNb3piX0t6T3pMVnFMdUVYY2FCVDhDR19ITUtmemxKNjZ6NDlJWEplU1o3UjlXd2dSVi1xN2YzZDNvMlpoV1JuMktKeTlV?oc=5
-- CICC: The More Credible the Federal Reserve's Hawkish Guidance, the Fewer Actual Rate Hikes (BigGo Finance) https://news.google.com/rss/articles/CBMidkFVX3lxTE93ZFRhN3ZfVmJaSjdCaW1pM01kcU0taDZLcXVhenE0OTlqRE5WU0FaZi15MFRyWmhwSEpKRXpJS24xY1lWY1YtbU9JMl9OUnhuRVFXNE93b0NjVFlGX0wyOENmcmU1OXFodVJOLU9XZkVaN3RDUkE?oc=5
-- US Stock Market today: Reasons behind S&P 500, Nasdaq, Dow Jones' major gains in Christmas week (The Economic Times) https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaHpXcjlEbGhCV0szdjlUMTlqS0ZVdGpqVS1FQmhHZmpkV1psR1dPY1M5TWp6RDdKSmFySFpuakRlOEFNY3JUcFlqX2hnQ0VWeG1SbDdZeFlSSm5WNkhfYUVvYk13MVhlTld5TVhDcGZlTVQ3ZHlCa2I0ZU1sVjUtUER5ZTdSNXpQMHJmOWR5TE5rck9LX09Fdk4za3lJVEFxMWFDcl9IWFBiLWFIQ0phVGZVYmlHZ0RpTlJaSnVqRnEta1ZvM1lRRWpuRTFrSHh5WDV3a0M3NjdhVzdLbmNZdExxTTBfTmhCdi1kcVUxYWXSAfYBQVVfeXFMUEFmbGdCVHR6SGtaREFtMFFjMm9xRmpuUXhSWFZrdHZ0WnpRcXAzVXpCeUZEa2N2eHN3THhhUzRDNzhHNTgyb3pxd1JfYlpLemFPWTYxei1UTlZoVWJUalBxOHgzT0dfa2hMSVd2ZWpkbVpUd1IwU2dLVlE0S3FjNXdhSk0wdnJSaVpnZXBqU0ROaWRsZnVOdGRaMl9KaXJKNUN1QllHX2dKby1hOWc3VnUzTkJqZm1USi1RRlAtSml0RElfVlBSUmdKUmFHOFZHWUZOdUxfMjFHMDdnSm4wSnNSZE5zUDZYdzNJS2d5RE9qdkZndy1B?oc=5
-- China is strengthening the plumbing for global use of the renminbi (FT Global Economy) https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d
-- The Federal Reserve delivers a Christmas gift to Wall Street! JPMorgan (JPM.US) and Bank of America (BAC.US) are spared from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and divi… (Moomoo) https://news.google.com/rss/articles/CBMipwFBVV95cUxONHk4ZmVyU3VRNFNaUlJMczE0SFUzNU1oZmhDZDZ5dHljZVJCUTFWOXYzUEtGdlJsalVMa1pxcGRFWkpUZXdWSGxfSmgtNjY2MFdZMUJxZGlTTGtwMUNHMFN0YlNidjZCUk9vLVZyWjVYOVRSTS1rQnVnN1RFRFBFcW5YNVJjNGdBRl9ORm9ReUN3eGZ4YWthamJkcHhBN0VYT3Vwa3VPZw?oc=5
-- The Federal Reserve has handed Wall Street a big Christmas gift! JPMorgan and Bank of America are exempted from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. (富途牛牛) https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHBrUFh1ZnU1S1hoLXcxVVZyeXVLam02Y0tFNjY5aVRnb2Flb1I1djgwT2V0eTNrbnU3eHJldVB5WUw2aHl0d2JXci1JOThZNlFjdWxnSG4zWm1mNzhPRmhpRENaWGI1dnduX1phaVZIaW02Sk9xSVUxUWNBM0Fjc0tRVW56czM4ekZ6MDU5WGdWeHpKb1J4V2k3MG15a3hLYWRJ?oc=5
-- I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate? (MarketWatch) https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories
+- Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question. (MarketWatch) https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories
+- Buy-now-pay-later may push teens to overspend. Here’s how to prepare them. (MarketWatch) https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories
+- ECB clears Lagarde for WEF role (AzerNews) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqNHJlNnVPUlRzXzlDMUQ5SFowN0RuX3g4Q1RBbjNZdzhVTGF1eVAyX25MeFlUOWdHaVpZQ1Y5NEVzaFpMS1BsVWF2X0RXV05tdDZEWg?oc=5
+- Canada, New Zealand and now the ECB: Why governments suddenly want you to keep emergency cash. Why cyber t (The Economic Times) https://news.google.com/rss/articles/CBMiyAJBVV95cUxPNWs3NUU4S2dzOWRfb1JjbEg3eWFicURwRWxVU3lpdjVqWUh0SDlIR0Y4RW9PMEtUMktwT3BVamU1U1FjYWlKc3BTMy1vYU83eGowWG1LZzE0TVZPak5qbkN1RjFmajRkSm5TQkx4bVpUNDFLb2JsaGU0SXBfVW1HaC05T3dITXJKRDV6Vk0zQk02T0Zmb2E4VV9oaEdYR3l4R2U4M0tKZjVrcEpUZVpHSmNYNjNsN2pubHI4MVRiWFJnZFhTQWtGVEwzRGI4RGFEWFJBOEg4OHJRaGdJcm51Zm1aY2c1QVdpakRBZmdsYlpBSDZ0ZEpZZERfR0xWQ0xwSUowRkNmU2ZodExsQzVPNVJoN0JSOURNN2wtVHhQbDctU3lKNXl5NGJsNF94MWdESi01eW5JQU15LUJQM0pwODh6V2lyNXZG0gHOAkFVX3lxTFB0WEpvR1l3WFo2SENwZV92UER3OU5pQTJBbmVGcVlyQ0Z1RHRMUXhLeW11ZDQxNHZ2MXF0RG82cXk2LWd5YUl5Vmp4VVpBbjZCU3ByVTZSYjJtbDhNSmVNV2kwZWRaNFlTZ0VVNWFvcXF5dzdfQzU3ekpqQklZVlNnak9kejlFM19aQ044UUdURHI5NEpQUmFWNWVwYjFjZ2ExOFZ2eDJIM2p3cFlVUXgwWGFXX2ZKTE50QmMtbC1WWXhJSEZLaVdrYjRwOWFpdEZsSGV0Q3ZJdHJaM0llamRoVWU3bmhkckxUSm1seFVjaXpGWGxNSldiZ29scGJTbVZOaHktcWpaNHJpTkNzNFBxTGtEN3FZLWNpLURrWEM4MlI5ajYzRGwycFZYSmZrcUxtdXBXQ1NYcGpSdVZkX3V3UDJrVGRLZlM5Z0ZrU2c?oc=5
+- Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year. (MarketWatch) https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories
+- Chip stocks fall on US export curbs (FT Global Economy) https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1
+- After Canada, ECB urges people to keep cash amid rising cyberattacks; says situation worsened since April (The Economic Times) https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQU9wU21KRFpUNFhfZ2tjWE1QdkI4Rk9fTGZTTFBubTF3NkpQTVFyN3ZxUFFha3ZaZVlENzBsb3dFUEJyQ3VnTmk3TTBVZi1SOWVxMmhMNDBKTkRWVWhnVUk3MGdZOHJHVjV3TzdPbjRQcEgzN1JsZEpkSC0tYW51NHJhdU5Hd2pLNnNrZGhkZHVKUnpkcGRKb3NpSldrajc1VGFEdWNuejZYSzZiWjhNX05temtveGJIVFRYN2VVcVRndEczMWpHQjA0a2o3SkxHNElDV29fcnA4dVFKYlRZNnpQSjlRajV1bk84MDZn?oc=5
+- Scams are still big business: How to prevent fraud and put a wall around your assets (MarketWatch) https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories
+- US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent (Yahoo! Finance Canada) https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS2FQaGJUT0NkRHJjT0s4WWVRMklBMVZ5MlVuR3R4MjBucno0UGRPZnY0bWRxWGNrb0hCRTk1c2s0NXdaX3JuYk9reDlTRUxrSjI5Snl5Qi13dHpHM085cENPUDZOakozdUhWdTNlR3ZiUHJNUXBFZGp6dEdIOXVCTEJjS3FObS1GbEMw?oc=5
+- Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks (MarketWatch) https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories
+- Federal Reserve to deliver more tightening in first half of 2027 (Financial Times) https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5
+- Fed to deliver more tightening in first half of 2027 (FT Global Economy) https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47
 
 ## Headlines: Companies
-- Weekly earnings preview: Paychex guidance in focus ahead of Dec 22 report (Investing.com) https://news.google.com/rss/articles/CBMizwFBVV95cUxQSEZ6WjZBcmJqTFdVdjZxTWQzZ1BxZzFCaURDcDgtUXZmelpEbmRLRTQ1bVUtTDhva1FOU00zVDl4bTY2akxfV0huUGFWV1YtT0RrYkU4enZkdjREM2lNV3p3bHozY3IwOVd1ZHYtWDIxRVJkajJJS3FaVmtYNzVFd2x4QXBEMDN0RUpNNHRLOElydXJic1llXzZIaGJsMXJwcXV4cXhuQUJpYlFHdDdvRE1wZVBzZXNjZVVEM3ZIVGNoVmNRbkI4UHpaV09rRDg?oc=5
-- Optical Cable Corporation Reports Fourth Quarter and Fiscal Year 2026 Financial Results (Nasdaq) https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXE3amRUQUtxN2ZWdEhVbWpIOUtTbnFZWkhabVQyOUpNVUpVRkcwNDZfU3llNTM1bXdRcjIybFZERFRyUkstcWRDN0V6NnhpRHVvUWlGLXR3bzFyc1dZNi05U0FYUDNZX3dhM1JUU2N6bTJnay02SjFLSXl2SHlRRjZVTlVQRFpIOENaQ09raEZ2V1V0ZndEZTFMVEdjNXFPWnd3eE9MY1ZyNTEzY1VzaEhrXzJYQUZuN3FB?oc=5
-- JPMorgan Opens Kinexys Blockchain Access to Japanese Banks (Briefs Finance) https://news.google.com/rss/articles/CBMijwFBVV95cUxPbDRqem1weWs2S0lpdzRKQ1FROXA1eHN5SUtBY0t0NWxQZGZKTTBVZlROQ1VPLUNHU2xIUF9uMUx0M3FSSVBBZi1zRVI2bGhXeWNkVnRpUnVIdWJTWmVfRGR4cm14QlZ2bXFfc0FiekdDTFVrbkU0RjRqWUczVVZsUHM0ZW5OZWp3cWliaWh5bw?oc=5
-- RF Industries Matches Estimates As DAC Momentum And A Cash Turnaround Offset Thinner Margins And A Shrinking Backlog (Finviz) https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcFRtTTd2alZiLWxtaEUta3dJZ01ZXzRES2tCTzk1dzZOT3NzdTJUZ0pTWGV6VmxWeWgyNnk3YlJyQUZXVlBhdXQ5RHE2Q280NXhKcjlPTlNHOFE0cXVUaFRSRkM2X2JwdXV3UVlYWVpPMkozblk5cnZlRVNXTW42a3dwNHpnSjRKY3h0dGZldUl2ZmEzZDQ5RzV1eFFfZG94NnR1ZEs4a2QyLXY3eWxfX05JcTRiMjJGYlAxNjRpbEFnVDFrN29hdEs1dWZmOFNtZEgyd0JPeW12VDN0b083Ug?oc=5
-- Global oil market may not be as oversupplied as thought, Goldman Sachs says (CL1:COM:Commodity) (Seeking Alpha) https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXd0a3gxZ3NTNnlJc0lRY3A2WE5iaU1XYm41cWdJeUZyQ3BUWGRGWk1ub2JhNjMwd0QyaFBGRGpzbEJvY1QwdlJJZVQ4d1htT3BLSEw1NHhHZnFqQ1hJVkZ4VUNMRVEybWpDRUtqWVdyc3dTZHVMbjRnTUtUMVZLcFdlcXNhUVRrdThxZDJ2WDRlOWFsb0ZCN1JmZ0EzYW1IWmpnNkNOM0MtYXF1QjBLU3dB?oc=5
-- Gatekeeper Reports Record FY2026 Results with $42.6M Revenue, 34% Growth, and $3.9M Adjusted EBITDA (TradingView) https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM1RfNFR2OVFRTXhiaENfX3FLaUE4TjNHeEZocGhqSnNhU3RrbDcxSmUtcHpqTEtjeF9aY01qQlJiazllV3cxLW1ndVRKbDl1azB1SE9PRUhLUzdBQU95SFZuSlB4SEppTFNmaXVacmw2bjRVZUhTOW1ieWh2dnJ3dk9YcHNjUlZ0a2EwbUZfSU1sYzRkTXQ3THVKWUtXVjV5ZHlxRXJtQ1hLSzBLVG9ibmtNMHlkUUh5YXZCVUxWV1gwQUMyXzdTSE92WnBHWExhMW9nNFVLR3lwY0FGXzZPaUYxd1UwUWljRjVGcmdB?oc=5
-- The Federal Reserve delivers a Christmas gift to Wall Street! JPMorgan (JPM.US) and Bank of America (BAC.US) are spared from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and divi… (Moomoo) https://news.google.com/rss/articles/CBMipwFBVV95cUxONHk4ZmVyU3VRNFNaUlJMczE0SFUzNU1oZmhDZDZ5dHljZVJCUTFWOXYzUEtGdlJsalVMa1pxcGRFWkpUZXdWSGxfSmgtNjY2MFdZMUJxZGlTTGtwMUNHMFN0YlNidjZCUk9vLVZyWjVYOVRSTS1rQnVnN1RFRFBFcW5YNVJjNGdBRl9ORm9ReUN3eGZ4YWthamJkcHhBN0VYT3Vwa3VPZw?oc=5
-- Habitat for Humanity receives $1 million in grant funding from Citigroup (Dakota News Now) https://news.google.com/rss/articles/CBMiowFBVV95cUxPZktpdHFTSGJYZXFDcmFndlJTcUh4V3JzelFGZGhCcEZkNHhGWnI5aEEydEV6a2ZUSUg3RE1OaU9tRnhrQTA4Wll4dC1MdURuaGlHTHllY29MUV9zN1NBZnJhWmZCRWVxckNMdHJvbFowcDRlVlV4WGtnTlZNNWljTFppQ0haT1hWMzBYVnVWd2pBMEktRzBicDhOTWxsRnR4OXlz0gG3AUFVX3lxTE1LT0lzc0IzMHllS2p5ZVJRZ2ZfM2s0cUNZa2tUMEphdjZsSzBlekJnYkRwX2xxNWZQd0dMdWNkNFhITmhQbFZzZjVpVzRhZy02cWMtcFRicVBELXBjU0IwX0NtOHNRa3Q1bjVLUF91aWl1SDlDeWRld2RlS1VpX29CejZPQUx2VmlFWkxIbXBkSG8yUzlHV1N6ZkVsNGxtWjZLYjZGcFFldmdZR1VnblJOcHQ0ckNrNA?oc=5
-- JPMorgan Chase buys $60 million in Aberdeen Municipal Income shares (Investing.com) https://news.google.com/rss/articles/CBMiywFBVV95cUxOeVNVUDJOdnJJRjJIOHFTTUtqbk1yVEhydlpfQkJOUTBUdHNFWDhzTlgySF95Zml6QU4tYkxBYkxDeXRma3QtLV9CWksyUU80U3FxUC1BVExWOXdGTlpRcVY4YURFVFpNQ3dKWG1GM3lFSVRUT2lERFUzZ2VodXA5U3BnYjloR3JobHpZQ3ZJRHI1Zzd4bmMtTjNsbmRPRlB5eS1ybjBRY0EyTzdsRDBjMmF0M3MyYkJpM01LWEhIWXBiNm11ejBLd2pFaw?oc=5
-- Citigroup Repels Investor Appeal Over ‘Generic’ Risk Statements (Bloomberg Law News) https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ290WVE4cjk0Y2JiZzdqRVNDNUlCZDg2c2hSZEJ0ZEZUMlJYb3U3ZTBvaHNMVkhsN18yN28zckY2bElDSUJrT3BGaml1MHBhU05RVmdheEVhT1ZVMkNWaktNbmlnajY2TDNXMWlGcDJtMl9aeW8yeEJqc1lwamF0ZGN3Q0plbmNCVnhVellCVUtYUS05OW1NT0hGc0ZqekhISDgxb2N4TUVrdw?oc=5
-- Fed holds JPMorgan, BofA capital surcharges flat through 2027 (Investing.com) https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclFMa29ydGFZaVFLYVRtLVRkemxhOUMzLXNyd0FCNG1rdXVZT2h1TnQ3UGtLVGxNMDBaa1RTXzBocHliaGxVblk3ZS05TnhBZ2hhdXBYbzM2U25GdkYyd3R6cndxdDdweHNnOVVrSGFDSGVhMVFFaWMtVExUTzFnUjNEMWFXSjBwMHkwY3ZDb20zTUdLY09sOVNhdC0wRHBjOXhmTTNIRjBvNVdIUGg4WjlBNEc3OUc2?oc=5
-- Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule (WSJ) https://news.google.com/rss/articles/CBMixAFBVV95cUxNRDFZX09WTXoxRUx1Y1M1NkFHNF9Ba1RwMmhtYlMwX0t3MDdVbzVCbm1kYm9TUEpWRzMxTVdONnI3R2VUQ3EzRVFOZHB1dHVFY2k2bGVSNmt4QWtfa3hGX25vZU9JTEhPUFVEeFk0czF3ZmRHb0lpRDRSc0ZJaU1XLXhjdi1xVnhubDRzeU5BSTJzQjQyNzJMek10Zm03b1M0YmE0c0N1bFZsWHJBc0NfZkZuQV9EejVFS2JtNkFiYV9Vb19H?oc=5
+- Bombardier Curbs 2026 Business Jet Delivery, Revenue Guidance (Aviation International News) https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmZ4V1R2VEdiOGU1bl9jdlFwelN0QW1BMjVOeGlIQktTd2tNYVNyblUwdlp3ZGpGTzVYOG1tQjBzRE1jQlpOWTdfcjRIbmNGeDVtN0FTLUNPSVJMc0xiSk9id0h2Z1hpT214YVFIbV9UX0NINXhWSW1CbVR3dlRKLTNSLXREQ0VJdGh1Y0dpN1Y3VGt3Q1YycEJwNjhTY2l5NGhrWU1kb2MzWkRZQUp6UmlyT3owSlU?oc=5
+- Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound (Bloomberg.com) https://news.google.com/rss/articles/CBMisgFBVV95cUxObjlndFp3ZU9IeHhibl9UejY3c1BncUpZV0pjdEdNYUJ0TkZ0RWRqSDE1ejZCbV9BeFQ3NEJ4d0drV3lNUkllVlFSLTJYd29kYmFJOWgyR3RwTV81bnc1Nks5ZHE3dHJYLTc2dWJwdnk5NXFYVUh2TDJPMmhpaFp2cEpkR0dXU2tGNjAwenVfczVra21wUEJkOFhkazRpTkE2OWhZUmhPNVk0X0czSkdyaFV3?oc=5
+- Track Group, Inc. Reports Fiscal 2026 Financial Results (Nasdaq) https://news.google.com/rss/articles/CBMijgFBVV95cUxON2MzMnE1bG1yTmx6NWVjVGlDMi1uMm1mSjRabV9iejZacFlWQWVmc3ZHdGJFQks0TWFCWHBkRzViQ3JzZ29Oc2xkVkpMbkVEclpRcWdoV3hveWJ0VHBwb3ZuaFdiLTJQLVBMNXFKc0JmcE1YRWlyN3d0czRRbVdlS3lvN1NNWU1XaERKaVR3?oc=5
+- JPMorgan Just Revealed Its Top Stock Picks for 2027. Here Are My 3 Favorites (The Motley Fool) https://news.google.com/rss/articles/CBMiugFBVV95cUxQNm9vWERjc1BCRWRxWWtWMl9sNElCa09yVllzNEdWNlRkMjVjQlNXRmZWM0J6cTRRUHFwajF0UFVQUkpKUUMwM0dKdEJQVkFydDdmR1FWclNZb2tObnRaUjJVUnJlZUtXMVliNmZyRmtVR0xsaWxqZHluWkJVMDEtQVBPSjhkeThCQlZ5XzRJU3hYZTFMdEc3MlZxWnJGekpIb0pPMFpBMEg0Y1RhUE44b3BWMnpyOGhYMEE?oc=5
+- Bank of America cardholders can get free weekend admission at some of Chicago’s best museums in 2027 (Secret Chicago) https://news.google.com/rss/articles/CBMieEFVX3lxTE1GVXJVRzdLOFRaMlAyaHpMUG1lazlCSU9JbEo0aEQ2cnlSRkdsZVdKVkl2enh5MExQb0d5OTBuQVViZHBwOGlmYTBnN3hIQVNuNXNWLWlHSzdwYVF3VVJaRl9Vd0hPdkQzSWRWMU9GTXFHM1owWjZMRw?oc=5
+- We haven't seen net job destruction because of AI, says Bank of America's Claudio Irigoyen (CNBC) https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2h2MGYzeXlhR3NscmlBaVNCeXlWRGdfYUNlMGIyRGhGeE1YVFRSRVpIQUVjQkhrV0pKR0ZuYWNqeW83Z0tGR0F6c1ZCcWlROTZWcThpRDBoaEJ4N0NKYXplZzc2MlhlSWY4ZXZVSXNjdkJSQ0NGYVFFRzZIbWV3bGFUcWJWblRIaFZwQm1VMHlVaUFvVmI1UVRXaW1NRHpVZDBobHhvd3ZsUjd0MFZGN0YxMjA1aFZlMVZpblRsbWhiRWJuc0hZMmtR?oc=5
+- BofA Expects Next Congress to Intensify Focus on Banks, CEO Says (Bloomberg.com) https://news.google.com/rss/articles/CBMiywFBVV95cUxQR0NUQU1VSGNPVi1mUkVNTGNCaW5YZ256a1pZejN1THNldXhFT2pRQXZoY1NVR3NYdUZRZl96NzRIUGpfWnVfN05vMzBxX25EVURzM1FKa2JZa3Bjd3doTkNKYkZMTFpHYXQ3dWtjNFJKNHIxeEQ2N3QzZUJlU25TR0JVV3N5RUhlTnR1WHR0SzJrRGQ2bFFkWWVUa0czVUw5bkxDWnRDbHFydklkUndhN3hfaFNvQkZKS21HeWp0QmNBSXJoSXpRVURlQQ?oc=5
+- Bank of America Private Bank leaders on charitable giving strategies for Boston business owners (video) (The Business Journals) https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWEllMUVPZW9jcUxjQ0RYR2Q3QkItRWliN1pOZms5ZXg2WEVlWXc4RllwOGZfeXlJTk5tWFNIYmtCYVFjQlF1THZIQ2ZsZkM0bnBhMXQ0M3RSQlY2eS1rM1hVMl9sLXdlN3k3dUdCRzdLa3RmS185eUdPcDFvOGI4THVxckpIcmRRTTFOMzVneF9QVmRVS3dOR01Ja1F2MW84dWlEekRGbmM?oc=5
+- Goldman’s Christmas Charts Come With a Warning — Who’s Going to Buy All That Stock in 2027? (The Dark Side Of The Boom) https://news.google.com/rss/articles/CBMihgFBVV95cUxPOElScDFlWHpiaHNidVdGRUl5VUJjQXpBR3pPbm1ydENURk16Z0pSRlZ3NlI1aWplYXRzcFh4QzBfZ1hWQjQtV2FlMmIxTFB4WkZpcFNUUTJGOHRvb1ZfTGExQ3NHeGZHZ0YyRzVWS3JZVzVXWGFJNk40WnpNV2tHRU9CZkE0Zw?oc=5
+- Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst (Yahoo Finance) https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXVRWUVqZzl4dG5MYnJCUm5LRWtlRWVKbGdNNF83blVTYXd0Y05KSllIZGM3NVZaQXF0MXlCR2F2Y2dJMXM2RWt5c09yb2t4V3YtX3RGSXpVQWFiY3l5bjlUZ1V4bHdUWFJDUkxmVy1fUHY4Y1BsZ3pHZDNsdkZwWXZTY0luNmNka1ZQQzg3VW5pcTZJeU9naFR4Nk1tUEFjVXl5cllicw?oc=5
+- Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik (CNBC Business) https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html
+- Retty Inc. Reports Earnings Results for the Full Year Ended September 30, 2026 (www.marketscreener.com) https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdnhuR1otdHNFSDhxRTFoTlFwOERFMGhaSXE2WlVpLVVaa0VZQk1hcXVLT3JiVGZ0UW53U2d5X1YtbW1PMzRBdU0wendWX2NVUFlCY0tzWnp1QVFaY2poRVZpMVJoTzR2SlJHV195SGhzZTNzNGpiY1B1TmNTeXZZQWRKTldab1licFo3OExaeWdkcldoQUtjWkNNcjRnSE9BRmJYQmV6NENxRmw1OXlpcnVSVkNsOFJuVE5JSDNVZkRjcjdXUnYyMQ?oc=5
 
 ## Headlines: Research
 - Stablecoins, Tokenized Deposits, or Both? (Liberty Street Economics) https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/
-- Monetary policy in the age of AI and supply shocks (BIS central banker speeches) https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks
 - The trading room at the Bank of France is 100 years old – “100 years at the heart of the markets, building trust” (BIS central banker speeches) https://www.bis.org/speeches/20261218-trading-room-bank-france-100-years-old-100-years-heart-markets-building-trust
 - We have kept the policy rate unchanged (BIS central banker speeches) https://www.bis.org/speeches/20261218-we-have-kept-policy-rate-unchanged
+- Monetary policy in the age of AI and supply shocks (BIS central banker speeches) https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks
 - Creating Tokenized Money (Liberty Street Economics) https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/
 - Undiscovered country (BIS central banker speeches) https://www.bis.org/speeches/20261217-undiscovered-country
 - Welcoming remarks - Establishment Ceremony of the International Chamber of Commerce (BIS central banker speeches) https://www.bis.org/speeches/20261217-welcoming-remarks-establishment-ceremony-international-chamber-commerce
@@ -189,15 +189,15 @@ Next FOMC decision: 2027-01-27 (36 days away).
 - Financial stability in the age of AI (BIS central banker speeches) https://www.bis.org/speeches/20261217-financial-stability-age-ai
 
 ## Headlines: Opinion
+- The Key to Successful UN Reform (Project Syndicate) https://www.project-syndicate.org/commentary/un80-reform-needs-bottom-up-engagement-local-communities-by-marisa-viana-da-silva-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
+- Oklahoma's energy, ag and aerospace fuel a $52.5B economy | Opinion (The Oklahoman) https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjJmWXdFQnNnVDNKQnZHNkk1aXdVNDVDWnY3RTc5ZWZSYXQ5cmVHaTJpOGUzVEMtcTZNdndsNHdHLWktb1FJTnRzRVVaNHItTGI4RnZWdmJpNVE3NS1PSkpDYkxvR2hlT0xJM3k5RHpGamdOUEs5UXlvcFlBQ2NLeXZhd0hsb21QMWplSWpkM0FvNEYtb2s3V3oyNGVqZW1BQVNwYTlkVm1fak9xTWRaeWhGdWNvLU50TGI5WlN0WFhvLVBWSm10czl4d1BCb1dtN2c?oc=5
+- The Main Threat to Liberal Democracy (Project Syndicate) https://www.project-syndicate.org/commentary/liberal-democracy-and-open-societies-require-self-reflective-civic-virtue-by-thomas-bernt-henriksen-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
+- The Benefits of America’s Booze Bust (Project Syndicate) https://www.project-syndicate.org/commentary/america-declining-alcohol-consumption-could-prove-economic-boon-by-todd-g-buchholz-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
+- Opinion: Newport must diversify its employment base before AI reshapes our economy (LINK nky) https://news.google.com/rss/articles/CBMivgFBVV95cUxNODh5RjV3dFBpMHl0ZzVacFkzNzREWjBEY0ZsbGthWmtpeUcyaUlLRThfdVJOamxZcV9ORzJCZ1pjQTU3VmFJQ2V1LWYtaTFtOTlxQmhBY1pIMVVtdnJWRmRrUkQ2eVBnbDJ3X1pUMTdLMkhpWkdLVWMyamdwRDBVNEZtd3h1OXZuX0t3YWdZZnRicHlpSTRQakNMQXpRREYtOWRPT3R1MFhwREZoMHdLZ09JYjdIaDl5NzdCZldn?oc=5
+- Best of FT Alphaville’s 2026 (FT Alphaville) https://www.ft.com/content/b4288dd8-068e-4fd8-81e8-8454514d7d6f
+- LETTER: The Fed and higher interest rates (Las Vegas Review-Journal) https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkdjeUpIU3lTcmNIRWV3bmFqV18wSEJtMDNPNWpidDJySGtFZzVEUHR5RzRaX3Y4cEJudENWd2R1RWZNZHJsSUNKeEExUzN3QXJleGM4Z2ZuX01OYVgwc2tHTUpyX3FoTEtaSGwtN2Q0OWRpMHRycWZtalNQS2xiRUo0OEo1eS1lUlN2WjN4WUllQXZfdVNPWERuVQ?oc=5
 - South Korea Raises Growth, Inflation Forecasts for 2026, 2027 (WSJ) https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3R0ODVMUUtGdHVLME9DOHQ0NjdvdkJrQktrdkVEc2xuYk5DSXZ6TWVtbjBDeGFnMEtHdUQzRWNvYllzNjNtMnNVWV9nMXA4V29lbWlfWkFoaGVaLWUxMFJzcFk1cERqZlVNcVh3VzBldTllSUdSSXB3R1VwWVJ5SHdFUTRBaTRWX19KWW1RZGVxaHRCbnpZcDFuSFg?oc=5
-- Fed caps GSIB surcharge at 2026 level ahead of new rule (American Banker) https://news.google.com/rss/articles/CBMilgFBVV95cUxQaUlILWFHRWRrV3Y1UmZJWnMyM1R5dm93MFhEMFVEbFVGQXVoYWVWVnBpRl8zcmVuOE5oRVN2Tm0xNmxxakN1YU10SkpVaHQzLVVoNW1CU3N5QjIzTV93Smc3LVFYZDJYRV9lbXBoMVdWZmEzVGlIbEZUdTlFVGNxZnFEYW5CSzNCdGJMS09ER253OXJCVVE?oc=5
-- Opinion | Hate ‘Christmas creep’? It’s better than the alternative. (The Washington Post) https://news.google.com/rss/articles/CBMimgFBVV95cUxNU091bXRNMVJEZFRLeDBicTVsMDA1ODY1VlR2YlFNTkdBd1hSNDJjV0kzbzVWbFZfaWtldzdnRi1sXzFlU1RpZzUzUHdQQURub0E4WExqZ01fT1BvX3Rnelp2QUk1S0hMNTE5UGh6ck52dmJieVZpa1FxNVJiU0VnanlXNjVWYV9FcmF6Q2tpNzdrZ3JSLXR2Z1dR?oc=5
+- OPINION: Porn, gambling, infinite scroll. We have a vice economy. Now we need an antivice politics. (CDC Gaming) https://news.google.com/rss/articles/CBMivwFBVV95cUxONUZxbFMzS2xndW1vTDdndnFOVVpMUUJTTG1wSkRNX1RGR3g5UkktWFFTd2g3UVY0TjQ4b2QwaVpUZGQ5U3ktN2Q5MU9OX1pDaXl5RzZ4bTJ3enRMNzRra2dzSkFER1RSdmxvd1J6bS1xVHoxNDlDcVdmdzBhT1kwdHVXNDZtV2FNb1VwalY0RzRoNUtEcHVtXzRuVlN1QWw1bGpsUFJQN0hHYU03UEZSckJEcDRGLWptZFNiRkNfbw?oc=5
 - The Benefits of Offshoring Without Outsourcing (Project Syndicate) https://www.project-syndicate.org/commentary/samsung-approach-to-offshoring-benefits-south-korea-by-keun-lee-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
+- EYE ON THE ECONOMY: Indiana a bright spot in the Midwest (newsandtribune.com) https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdFBvMFM1d0pJY05lMnh1WDJxR0xSbFJBLUxSUTg4RldfYXRRQ3pvYXFDZ0N4RmlVc20xTFdVdk1IQ201LU1SeHk1ci1rNE12TEtOWFdXUjc5NkJ5aFY4bmJ1b3RuNDhOdFo2bVJHYTBtYlJqVER4SFl3YkdYdnhYNkpYT0JwY2NUQUJnQ3hFRm1mdGJmMHd0ZVdaWlBCTXdJX0RGM3I0SEd2YnBJdkthZjdqQ1RESmVxRGpWYkxxMW9VamlwZnhPTmpUcE9oNUdXSFU5V3NPbU5ycl9M?oc=5
 - Two local blue economy firms become employee-owned (EastBayRI.com) https://news.google.com/rss/articles/CBMilgFBVV95cUxPYjZwVF80UVBYd01DU3RHeFZPZEJNemNiT0dPT1lmaFNVRUNlM2xsaExldExaenQzLTNJN083WllpckZibzhwdzRoSWNkcW9fSHFqaWk0Wll2TnlNNWlnVTljUDdYVDR1blNFMHBqRFpPZXY2NHZKd1Z3Mm9MRDQ1cVhYVmpFX0lSRFNsNzNjSExTWmZmWVE?oc=5
-- Middle Powers Are Hedging Against the US (Project Syndicate) https://www.project-syndicate.org/commentary/canada-india-trade-deal-reflects-broader-effort-by-middle-powers-to-hedge-by-brahma-chellaney-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
-- The Specter of Revolt Is Haunting the World’s Old Guard (Project Syndicate) https://www.project-syndicate.org/commentary/recent-wave-of-youth-led-protests-carries-a-stark-lesson-for-vladimir-putin-by-nina-l-khrushcheva-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
-- How Hyperscalers Could Help Cut Methane Emissions (Project Syndicate) https://www.project-syndicate.org/commentary/data-center-hyperscalers-demand-for-natural-gas-leverage-on-methane-emissions-by-georges-tijbosch-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en
-- FT journalists pick their favourite non-FT articles of 2026 (FT Alphaville) https://www.ft.com/content/3ea0ff6a-23e1-415e-9b4b-a48f07b3dfbf
-- Act now to avoid an AI sudden stop to the economy (Financial Times) https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGtDME9SVGFsYXVoRlU2WmxFb2VKZWlLbVRCa3dseFBmLVc0U1NxdGtna0JKNXJUemlueHh0TENyY1NRUjlydmV3NzI0cWNJRzRLam1IelgyX29zb1ZLSVlFZjExY0dHc1lLQVNRYUxPcVdBaGJaUDJpNTJVMkRlYmNXek0?oc=5
-- Opinion | A Federal Reserve for Main Street (WSJ) https://news.google.com/rss/articles/CBMijAFBVV95cUxQUnQ1T1VjUVctMlpKRnRmc2R2d05pVzB2eUFjSEhQNThUbG1hdWhLc1BWZzk1UjJjSmxJMDI5bGZxbmt6akhfV2R2OUdBSW9sN3NUQTJSc0FQN1QyQUtWb0VCcFlEcVpjRDh6VlBYa29rX2ZOMlpPQ2liaGpVSFFLWVhEV2ZkSEFUVFZETg?oc=5
-- Significant risks are facing the economy in 2027, but momentum should limit the impact | Expert Opinion (Inquirer.com) https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWZEMDVTdHkxa3llYW05NV9Jb215U0FBS3RSTHB5ZVBudFJfbV9HcEhMUDFSZTJ6Sk5uSExtZzdZVTFFT0sxQnJhUzE0b0JPYTFzV05Oa3ZBUzVQQW5hQlJsZjdfdXlOMHEyTHdQb2FCaWtCT1JBclFTalVneW15NlhoOA?oc=5
